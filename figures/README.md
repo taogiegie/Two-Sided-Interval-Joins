@@ -1,10 +1,6 @@
-# Figures and measured results for the main manuscript
+# Experimental measurements and plotting scripts
 
-## Files
-
-- pdf/ contains all nine vector figures in paper order. Figures 2 to 8 retain the earlier designs. Figures 5 and 8 have embedded fonts for portability.
-- figure1/ and figure9/ include editable SVGs, PNG previews, plotting scripts and their input data. The CSV, JSON and SVG files use local relative paths. No private signal arrays are included.
-- tables/ contains aggregated source tables for the additional measurements. These data support the new plots, Table 6 and the main matched comparisons.
+The figure1/ and figure9/ directories contain plotting code and input data for two experiments. The tables/ directory contains aggregated measurements for matched comparisons, parameter sweeps and stress tests.
 
 ## Check and regenerate
 
@@ -14,7 +10,7 @@ From this directory, run the following commands in Python. The consistency check
     python figure1/lead.py
     python figure9/supplement.py
 
-No data downloads, GPU or environment variables are needed. The default plot scripts read the local data files and write PDF, SVG and PNG beside each script. The optional paths for re-extracting inputs from the full run archive are unnecessary. The manuscript imports the resulting lead.pdf and supplement.pdf from its figures/ directory.
+No data downloads, GPU or environment variables are needed. The default plot scripts read the local data files and write PDF, SVG and PNG beside each script. The optional paths for re-extracting inputs from the full run archive are unnecessary.
 
 ## Reading the data
 

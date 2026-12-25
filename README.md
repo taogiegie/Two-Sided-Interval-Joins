@@ -4,7 +4,7 @@ Reproducibility materials for **Two-Sided Probing for Exact Interval Joins on Mu
 
 The join finds maximal intervals where a fixed set of channels stays correlated at the same lag across consecutive windows. **Strip** probes both sides of a candidate to rule out ranges of possible starts. **Packet** groups work for a resident, reusable layout. Both paths verify surviving candidates and return interval boundaries and exact rational scores.
 
-[Check the reported results](#1-check-the-reported-results) · [Run a small example](#2-run-a-small-example) · [Rebuild experiments](#3-rebuild-experiments) · [Numerical analysis](bounds/numerical_bounds.pdf)
+[Check the reported results](#1-check-the-reported-results) · [Run a small example](#2-run-a-small-example) · [Rebuild experiments](#3-rebuild-experiments) · [Numerical checks](bounds/check_bounds.py)
 
 ## 1. Check the reported results
 
@@ -50,7 +50,7 @@ Run the commands in each linked guide from that guide's directory. Use clean wor
 
 | Paper | Entry point | What to reproduce |
 |---|---|---|
-| Sections 3–6 | [Bounds](bounds/numerical_bounds.pdf) and [source](bounds/numerical_bounds.tex) | Numerical assumptions, quantization and conservative screening margins |
+| Sections 3–6 | [Check numerical bounds](bounds/check_bounds.py) | Numerical assumptions, quantization and conservative screening margins |
 | §7.1 | [Resident Packet](resident/README.md) | Build EEG inputs, signatures and layout, run the four GPU plans and check exact outputs |
 | §7.2 | [CPU comparisons](cpu/README.md) | Recompute 12 medians and replay six external baseline configurations. The original Packet CPU timings are archived, with the Windows MKL library excluded. |
 | §7.3 | [Traversal regression](stride/README.md) | Seven window widths, three thresholds and separate adversarial controls |
@@ -58,7 +58,7 @@ Run the commands in each linked guide from that guide's directory. Use clean wor
 | §§7.7–7.8 | [Same-device GPU comparison](engine/README.md) | Matched checkpoint expansion, cuVS, probe counts, service and repeated execution |
 | §7.9 | [Channel experiment](#channel-experiment) | Hitting-set filters across 4, 8, 16, 32 and 64 channels |
 | §7.10 | [Clock recovery](alignment/README.md) | Reproduce the comparison across public EEG revisions |
-| Figures and tables | [Figure sources and checks](figures/README.md) | Nine vector figures, plotting inputs and scripts for Figures 1 and 9 |
+| Figures and tables | [Plotting data and checks](figures/README.md) | Recompute aggregates and generate the experimental plots for Figures 1 and 9 locally |
 
 ### Dataset access and preprocessing
 
@@ -84,5 +84,5 @@ Resident search starts after upload and signature construction. Build-inclusive 
 
 ### Data and software terms
 
-The repository contains source code, scripts, public record identifiers, input checksums, derived measurements and figures. Obtain the original signals and other third-party datasets from their providers, subject to their respective terms. The [MS-Index adapter instructions](transfer/README.md#q4-and-table-5) specify the upstream revision and dependencies. Its [upstream license](transfer/ms9/UPSTREAM_LICENSE.txt) applies to that project. Third-party software retains its own license. No additional license is granted here for external datasets.
+The repository contains source code, scripts, public record identifiers, input checksums, derived measurements and plotting scripts. Obtain the original signals and other third-party datasets from their providers, subject to their respective terms. The [MS-Index adapter instructions](transfer/README.md#q4-and-table-5) specify the upstream revision and dependencies. Its [upstream license](transfer/ms9/UPSTREAM_LICENSE.txt) applies to that project. Third-party software retains its own license. No additional license is granted here for external datasets.
 

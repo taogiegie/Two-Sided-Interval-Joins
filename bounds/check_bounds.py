@@ -1,4 +1,4 @@
-"""Recompute the margins in numerical_bounds.tex. Python 3.9+, standard library.
+"""Recompute numerical margins for screening and verification. Python 3.9+, standard library.
 
 This checks scalar inequalities and the construction of the trigonometric
 table, independently of any measured GPU outputs or vendor library behavior.

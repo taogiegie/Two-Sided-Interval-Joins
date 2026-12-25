@@ -1,4 +1,4 @@
-"""Offline checks for the numerical note, screen regression and paper tables."""
+"""Offline checks for numerical bounds, screen regression and experimental tables."""
 from pathlib import Path
 from statistics import geometric_mean as gm, median
 from collections import defaultdict

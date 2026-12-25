@@ -42,3 +42,14 @@ __pycache__/
 /transfer/filter10.cu
 .DS_Store
 
+# Keep manuscript files and rendered plots outside the experiment repository.
+*.pdf
+*.tex
+*.bib
+*.docx
+*.aux
+*.bbl
+*.blg
+*.synctex.gz
+/figures/**/*.png
+/figures/**/*.svg
