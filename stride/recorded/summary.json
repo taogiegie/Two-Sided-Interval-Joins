@@ -1,0 +1,60 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "arch": "-arch=sm_120",
+  "cuda_driver_api": 13040,
+  "python": "3.10.0",
+  "numpy": "2.2.6",
+  "flags": [
+    "--std=c++17",
+    "--ftz=false",
+    "--prec-div=true",
+    "--prec-sqrt=true"
+  ],
+  "compiler": "NVRTC 12.8",
+  "probe_sha256_lf": "dd668fba937689ef51d7119107f192ac7d77bdb958407b3177f8439d83f6a827",
+  "original_sha256_lf": "3f0989cfc39d13ed23cb1f3c360bf68bdd4c9adf99509fd8185c85b63b8ba9fa",
+  "K": 2001,
+  "original_widths": {
+    "tests": 1884,
+    "positives": 1083,
+    "ties": 480,
+    "positive_pairs_missing_any_edge": 0,
+    "negative_survivors": [
+      585,
+      585,
+      585
+    ]
+  },
+  "additional_widths": {
+    "tests": 1413,
+    "positives": 810,
+    "ties": 360,
+    "positive_pairs_missing_any_edge": 0,
+    "negative_survivors": [
+      444,
+      441,
+      441
+    ]
+  },
+  "all_widths": {
+    "tests": 3297,
+    "positives": 1893,
+    "ties": 840,
+    "positive_pairs_missing_any_edge": 0,
+    "negative_survivors": [
+      1029,
+      1026,
+      1026
+    ]
+  },
+  "alias_controls": {
+    "widths": [
+      148,
+      296,
+      592
+    ],
+    "tau": 95,
+    "original_missed": 3,
+    "patched_missed": 0
+  }
+}

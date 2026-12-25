@@ -1,0 +1,16 @@
+{
+  "commons-io-1.4.jar": "a7f713593007813bf07d19bd1df9f81c86c0719e9a0bb2ef1b98b78313fc940d",
+  "commons-lang-2.6.jar": "50f11b09f877c294d56f24463f47d28f929cf5044f648661c0f0cfbae9a2f49c",
+  "commons-math-2.1.jar": "4ba6b73f55ff04cac3e77d8ed3676b696a222151a36ad18556554f4d1d55ee89",
+  "commons-math3-3.5.jar": "dcf9768726b82e8d7b8a928447b08bca7cfe2773d5120a63a41ec224207c1a29",
+  "fst-1.58.jar": "61f5eee7b6a0b68d42ad5697c60aaf356e6d81dc76725472340676e95fef4e97",
+  "guava-18.0.jar": "d664fbfc03d2e5ce9cab2a44fb01f1d0bf9dfebeccc1a473b1f9ea31f79f6f99",
+  "guava-mini-0.1.7.jar": "d3d5f9dc2949621abdae7add9646c7c97acf3533b007d0dbb003f1545fd01368",
+  "jackson-annotations-2.16.1.jar": "a4730771e6a495dd3793a42cdb8ce6bddb96c77e15f40c98fd8d9a7ae09e7286",
+  "jackson-core-2.16.1.jar": "f5f8ef90609e64fec82eb908e497dc7d81b2eb983fe509b870292a193cde4dfb",
+  "jackson-databind-2.16.1.jar": "baf8a8ebee8f45ef68cdd5e2dd3923b3e296c0937b96ec0b4806aa3a31bccd1d",
+  "JLargeArrays-1.5.jar": "6dca5ab23e1fdb9190a257c04687a9ea19111c36b6ec9478bce6b2a128ca1aeb",
+  "JTransforms-3.1.jar": "d9dffa3e27793040dccb97b054d95267df46e669c396bf1ca4f3b085069bc2d5",
+  "lombok-1.18.24.jar": "d3584bc2db03f059f984fb0a9c119aac1fa0da578a448e69fc3f68b36584c749",
+  "rtree-multi-0.1.jar": "c8a5279c76083554cd1c165ed4a530894a53a69f8c96cefe186ec2fbda25cead"
+}

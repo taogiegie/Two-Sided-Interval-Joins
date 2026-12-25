@@ -1,0 +1,1432 @@
+{
+  "sha": "7608ff4e0894838ffbb795a5d1e9d065e2e024e4",
+  "url": "https://api.github.com/repos/JdHondt/MS-Index/git/trees/7608ff4e0894838ffbb795a5d1e9d065e2e024e4",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f8e32a831966d7e1a8e3201dc8d2f9d289f04f2d",
+      "size": 3147,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/f8e32a831966d7e1a8e3201dc8d2f9d289f04f2d"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f64a4f0a2292d514ad1c2f54bea1bb485464462c",
+      "size": 1070,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/f64a4f0a2292d514ad1c2f54bea1bb485464462c"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e4bbb828e4d3baad17d264b55e472bd823603aed",
+      "size": 1975,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/e4bbb828e4d3baad17d264b55e472bd823603aed"
+    },
+    {
+      "path": "data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8188aca3f48651372529888ecdfe141550ea86a0",
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/trees/8188aca3f48651372529888ecdfe141550ea86a0"
+    },
+    {
+      "path": "data/instructions.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4dbff8e8eec191a85488bd1554b93dc52130ef5b",
+      "size": 1275,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/4dbff8e8eec191a85488bd1554b93dc52130ef5b"
+    },
+    {
+      "path": "data/synthetic",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4ec92422a0fd7ef915509e78e124e347ece96bc5",
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/trees/4ec92422a0fd7ef915509e78e124e347ece96bc5"
+    },
+    {
+      "path": "data/synthetic/0",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "257b4cce4e5e1df4304df051992893cc26457d1d",
+      "size": 10275393,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/257b4cce4e5e1df4304df051992893cc26457d1d"
+    },
+    {
+      "path": "data/synthetic/1",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a0a8b04df418f33158f62ed8215f29c553f143e",
+      "size": 10281105,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/9a0a8b04df418f33158f62ed8215f29c553f143e"
+    },
+    {
+      "path": "data/synthetic/10",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "088739b002324c05b6c1f01339d9bb5acbea00bb",
+      "size": 10281186,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/088739b002324c05b6c1f01339d9bb5acbea00bb"
+    },
+    {
+      "path": "data/synthetic/2",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b6c8e6118d3608ba4cdf3b6bbbbc56a43c738267",
+      "size": 10269614,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/b6c8e6118d3608ba4cdf3b6bbbbc56a43c738267"
+    },
+    {
+      "path": "data/synthetic/3",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ced18c326dbaffc979b84a763da285c2c05d13fb",
+      "size": 10273804,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/ced18c326dbaffc979b84a763da285c2c05d13fb"
+    },
+    {
+      "path": "data/synthetic/4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c07fa2afef67f1bf7826706a0a6e13d0ea6c0d29",
+      "size": 10263673,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/c07fa2afef67f1bf7826706a0a6e13d0ea6c0d29"
+    },
+    {
+      "path": "data/synthetic/5",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5a401892dc7bdafff7cbb6193e7fb0c659af2ac7",
+      "size": 10266964,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/5a401892dc7bdafff7cbb6193e7fb0c659af2ac7"
+    },
+    {
+      "path": "data/synthetic/6",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98f4297a7f7c3dc3cb9b691af75a8ea5a61ab774",
+      "size": 10273702,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/98f4297a7f7c3dc3cb9b691af75a8ea5a61ab774"
+    },
+    {
+      "path": "data/synthetic/7",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "596e5c1d565540e0e85788736400a7398fe253ba",
+      "size": 10274202,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/596e5c1d565540e0e85788736400a7398fe253ba"
+    },
+    {
+      "path": "data/synthetic/8",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "748c4942e8303ebd171e4c9a728becf3b2cc212b",
+      "size": 10260488,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/748c4942e8303ebd171e4c9a728becf3b2cc212b"
+    },
+    {
+      "path": "data/synthetic/9",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b5595f33c93979edc74076c61acc3384dee4e8e8",
+      "size": 10267627,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/b5595f33c93979edc74076c61acc3384dee4e8e8"
+    },
+    {
+      "path": "pom.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cebd985255398cb8054601d9b041dc562165a841",
+      "size": 3751,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/cebd985255398cb8054601d9b041dc562165a841"
+    },
+    {
+      "path": "resources",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "10e060351cc057868dbc51f4dd41cbc0ee24bfbe",
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/trees/10e060351cc057868dbc51f4dd41cbc0ee24bfbe"
+    },
+    {
+      "path": "resources/diffs.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6a47d46ea57f1720af2b38ea9560d4db220b6885",
+      "size": 2542767,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/6a47d46ea57f1720af2b38ea9560d4db220b6885"
+    },
+    {
+      "path": "resources/diffs_norm.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2df6a15e560052f07301f254a22f75380244fa17",
+      "size": 2530800,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/2df6a15e560052f07301f254a22f75380244fa17"
+    },
+    {
+      "path": "resources/mags.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d6b772669ee3bb5e06238162bbecfeb4e1865b40",
+      "size": 2524836,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/d6b772669ee3bb5e06238162bbecfeb4e1865b40"
+    },
+    {
+      "path": "resources/mags_norm.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e8f51c65a9c198ecadba5b7dd43d803e22a75cc0",
+      "size": 2517909,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/e8f51c65a9c198ecadba5b7dd43d803e22a75cc0"
+    },
+    {
+      "path": "run.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0a273d2b5ec7c006052cac080efeb2acb861c3e7",
+      "size": 1041,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/0a273d2b5ec7c006052cac080efeb2acb861c3e7"
+    },
+    {
+      "path": "src",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "42d9be00e799368b584987221af7471b644d74fb",
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/trees/42d9be00e799368b584987221af7471b644d74fb"
+    },
+    {
+      "path": "src/main",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "831952a010fd9103b0f2d65e14c507c8e84bb6db",
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/trees/831952a010fd9103b0f2d65e14c507c8e84bb6db"
+    },
+    {
+      "path": "src/main/java",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4f3218a31e25e80009386813d96754be05817856",
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/trees/4f3218a31e25e80009386813d96754be05817856"
+    },
+    {
+      "path": "src/main/java/io",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "fabe6b08871e0d0c3495050c96fe74ee7975d459",
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/trees/fabe6b08871e0d0c3495050c96fe74ee7975d459"
+    },
+    {
+      "path": "src/main/java/io/github",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "acaa74e266f7ca648f9caced60f77ee83b5ea0b1",
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/trees/acaa74e266f7ca648f9caced60f77ee83b5ea0b1"
+    },
+    {
+      "path": "src/main/java/io/github/Main.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "081dc131daaa7d66cd5861fe08cbbf58191a05fa",
+      "size": 8200,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/081dc131daaa7d66cd5861fe08cbbf58191a05fa"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8712864caa45a7c552c757ffc1a0d3a23f424a48",
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/trees/8712864caa45a7c552c757ffc1a0d3a23f424a48"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/Algorithm.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8af3d412c43a585e7358caa46a321ed418dddfd2",
+      "size": 8859,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/8af3d412c43a585e7358caa46a321ed418dddfd2"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/AlgorithmType.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c2cfd6e3232124492b2ae182e517f98f48b2f2a0",
+      "size": 140,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/c2cfd6e3232124492b2ae182e517f98f48b2f2a0"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/BaselineWrapper.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c0d134afa56987ac5c09ce96c971957c1846b8c",
+      "size": 2157,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/8c0d134afa56987ac5c09ce96c971957c1846b8c"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/BruteForce.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d4252e5244430bd95383328dad40de433cdb123",
+      "size": 1770,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/2d4252e5244430bd95383328dad40de433cdb123"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/dstree_org",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "aaab4fdb50cd87a9c3c2015bee07913697231248",
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/trees/aaab4fdb50cd87a9c3c2015bee07913697231248"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/dstree_org/DSTreeOrg.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08c4b6faad0518152d814bd64a2d7602b3b79b61",
+      "size": 6006,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/08c4b6faad0518152d814bd64a2d7602b3b79b61"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/dstree_org/DistTools.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e8127a40847079c7e61ea612563f437c8213307d",
+      "size": 1591,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/e8127a40847079c7e61ea612563f437c8213307d"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/dstree_org/FileBuffer.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "647cb4ef0671b95013a44495c6ba63e709a4bdca",
+      "size": 3949,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/647cb4ef0671b95013a44495c6ba63e709a4bdca"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/dstree_org/FileBufferManager.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "01e2d8305dcd2c3fc9acda72cf97c51b97675211",
+      "size": 3616,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/01e2d8305dcd2c3fc9acda72cf97c51b97675211"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/dstree_org/INodeSegmentSketchUpdater.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a37d9b40b2ea84fe7acd39c1c661f1bfa81e7b54",
+      "size": 397,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/a37d9b40b2ea84fe7acd39c1c661f1bfa81e7b54"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/dstree_org/INodeSegmentSplitPolicy.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cee09407eb85be026e9c2009f938abcf57b8350b",
+      "size": 434,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/cee09407eb85be026e9c2009f938abcf57b8350b"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/dstree_org/IRange.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d5de0c7bdeda0c8a117f47f07f4adfcab70af37d",
+      "size": 318,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/d5de0c7bdeda0c8a117f47f07f4adfcab70af37d"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/dstree_org/ISeriesSegmentSketcher.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5a70e20eb98936d0cea0e9d22d44594b4a34ab71",
+      "size": 368,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/5a70e20eb98936d0cea0e9d22d44594b4a34ab71"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/dstree_org/MVDSTreeOrg.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "38f27d5f4edf063f77043eb5e545d8ff9f5b2a9b",
+      "size": 3500,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/38f27d5f4edf063f77043eb5e545d8ff9f5b2a9b"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/dstree_org/MeanNodeSegmentSplitPolicy.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "489adda517f9faf1aef1787daf8651d2f0786bdf",
+      "size": 1591,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/489adda517f9faf1aef1787daf8651d2f0786bdf"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/dstree_org/MeanStdevNodeSegmentSketchUpdater.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe874dd6b03aa72096b8bf352c350735cbf27598",
+      "size": 1690,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/fe874dd6b03aa72096b8bf352c350735cbf27598"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/dstree_org/MeanStdevRange.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bc5c7c726107bf7e03c883feabee8113219c96be",
+      "size": 595,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/bc5c7c726107bf7e03c883feabee8113219c96be"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/dstree_org/MeanStdevSeriesSegmentSketcher.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab77f950d4dc1fb616318e66e186014aeca2b4b8",
+      "size": 864,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/ab77f950d4dc1fb616318e66e186014aeca2b4b8"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/dstree_org/Node.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "daa317e46f5a623ddaf5cbfa9ebeb4afd5dee7cf",
+      "size": 13960,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/daa317e46f5a623ddaf5cbfa9ebeb4afd5dee7cf"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/dstree_org/NodeSegmentSketch.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e8195974225bdb4a4ffc3ea4eded8a96c35cb83",
+      "size": 248,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/6e8195974225bdb4a4ffc3ea4eded8a96c35cb83"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/dstree_org/SeriesSegmentSketch.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a4458933d230a7dc48d4fde205a0e50d0129a6b",
+      "size": 250,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/4a4458933d230a7dc48d4fde205a0e50d0129a6b"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/dstree_org/Sketch.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c4b7c875a9a335fa5c89f910eb73a3ebe24ead8d",
+      "size": 300,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/c4b7c875a9a335fa5c89f910eb73a3ebe24ead8d"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/dstree_org/SplitPolicy.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "17acc91554472c7cad102c0cd73f3cc1ada56c95",
+      "size": 1275,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/17acc91554472c7cad102c0cd73f3cc1ada56c95"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/dstree_org/StdevNodeSegmentSplitPolicy.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "95d5380e981545978d44d8f969324730dac6055f",
+      "size": 1537,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/95d5380e981545978d44d8f969324730dac6055f"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/dstree_org/util",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8024b1a8809b7d330c650c4f0cb42ab256c81eda",
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/trees/8024b1a8809b7d330c650c4f0cb42ab256c81eda"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/dstree_org/util/CalcUtil.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2619850a342a140d1ff8c3706c6734a18933a00b",
+      "size": 2425,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/2619850a342a140d1ff8c3706c6734a18933a00b"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/dstree_org/util/DistUtil.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "28912c88ba1c112fc6a54a0392184a34c1a27c79",
+      "size": 4465,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/28912c88ba1c112fc6a54a0392184a34c1a27c79"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/dstree_org/util/TimeSeriesFileUtil.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e42d3d0b8ace3f3c2634a84d374a91e9ad46965c",
+      "size": 1474,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/e42d3d0b8ace3f3c2634a84d374a91e9ad46965c"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/dstree_org/util/TimeSeriesReader.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1956c666ef4082e00392abad836bdd78979a4309",
+      "size": 2085,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/1956c666ef4082e00392abad836bdd78979a4309"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/dstree_org/util/system",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cf962146534bb9352eb51f6dd174a219c6e54a06",
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/trees/cf962146534bb9352eb51f6dd174a219c6e54a06"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/dstree_org/util/system/SystemInfoUtils.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7e12dada5c8f12b7c767e371635fd477b9a5ab61",
+      "size": 120,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/7e12dada5c8f12b7c767e371635fd477b9a5ab61"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/dstree_org/util/system/SystemInfoUtilsImpl.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "587454c50430e81f7aa755e30df3b1d1bdefe3be",
+      "size": 339,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/587454c50430e81f7aa755e30df3b1d1bdefe3be"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/kvmatch",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "dca6b17332f6bcf7b8365561578c79068c9088be",
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/trees/dca6b17332f6bcf7b8365561578c79068c9088be"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/kvmatch/KVMatchIndex.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99cf88fd4fc46f198fd45e2f8cf7dd34fc47987d",
+      "size": 1440,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/99cf88fd4fc46f198fd45e2f8cf7dd34fc47987d"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/kvmatch/MultivariateKVMatch.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e1f575bd12fa3d432dcb556730e2b2681cf77735",
+      "size": 6116,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/e1f575bd12fa3d432dcb556730e2b2681cf77735"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/kvmatch/NormQueryEngine.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9038a452b013847caa416c661c6de7aa2965864",
+      "size": 13135,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/d9038a452b013847caa416c661c6de7aa2965864"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/kvmatch/QueryEngine.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7595713116ac5e2fca14b3984cd5f770fb18677b",
+      "size": 9348,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/7595713116ac5e2fca14b3984cd5f770fb18677b"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/kvmatch/SingleIndexBuilder.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "07503a03845561ea6741f63682e0fe003c45b5da",
+      "size": 7780,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/07503a03845561ea6741f63682e0fe003c45b5da"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/kvmatch/common",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cf1862e267f6952dc9f704b278261b120a07446a",
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/trees/cf1862e267f6952dc9f704b278261b120a07446a"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/kvmatch/common/Index.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "38b193bf3d5cba6647d1496c2a993f01da1ecee5",
+      "size": 815,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/38b193bf3d5cba6647d1496c2a993f01da1ecee5"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/kvmatch/common/IndexCache.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4edc12c3e111573944d91483f5f346d58349324b",
+      "size": 1704,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/4edc12c3e111573944d91483f5f346d58349324b"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/kvmatch/common/Interval.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cd889ad67c4e94f0610b426b3fcc6801c2e71363",
+      "size": 1471,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/cd889ad67c4e94f0610b426b3fcc6801c2e71363"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/kvmatch/common/NormInterval.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "efcd13d3d0242a7cab8c44f23a45646e8161af35",
+      "size": 2910,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/efcd13d3d0242a7cab8c44f23a45646e8161af35"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/kvmatch/common/Pair.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "714176a92498e7e99243b6fa6c43fccbf65a187e",
+      "size": 2953,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/714176a92498e7e99243b6fa6c43fccbf65a187e"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/kvmatch/common/QuerySegment.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e5b88ed63c7723abf9dfa25f20f45ebfaeb7d019",
+      "size": 976,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/e5b88ed63c7723abf9dfa25f20f45ebfaeb7d019"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/kvmatch/common/entity",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b49c654a3a9daf5ad0fa4623c31578d58dbf6b4e",
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/trees/b49c654a3a9daf5ad0fa4623c31578d58dbf6b4e"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/kvmatch/common/entity/IndexNode.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ba4770106279723c0589f3ea81dd33816edae6dd",
+      "size": 1353,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/ba4770106279723c0589f3ea81dd33816edae6dd"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/kvmatch/operator",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2ef5821c9d575b70480e6064716c674d808f1eca",
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/trees/2ef5821c9d575b70480e6064716c674d808f1eca"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/kvmatch/operator/file",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1bfe03e9c225b0da3ad430a69d6ebd818acaa610",
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/trees/1bfe03e9c225b0da3ad430a69d6ebd818acaa610"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/kvmatch/operator/file/IndexFileOperator.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "96c236c00eafb9d3d8b7486980b7023328e33aa3",
+      "size": 2221,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/96c236c00eafb9d3d8b7486980b7023328e33aa3"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/kvmatch/statistic",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "32d97e589c84757ef6a0ff13c2beeb531921c77e",
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/trees/32d97e589c84757ef6a0ff13c2beeb531921c77e"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/kvmatch/statistic/StatisticInfo.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bed49fcbbbe1abef56f086eb2be6012671d45b1a",
+      "size": 1685,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/bed49fcbbbe1abef56f086eb2be6012671d45b1a"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/kvmatch/utils",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "271b5d75ab274c72e546316563921bd080ebe2ce",
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/trees/271b5d75ab274c72e546316563921bd080ebe2ce"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/kvmatch/utils/IndexNodeUtils.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e15c07b719ce688257a26243d08666a07faee37",
+      "size": 3638,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/6e15c07b719ce688257a26243d08666a07faee37"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/kvmatch/utils/MeanIntervalUtils.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aff07ab6177ebbda28a73dbf7cf0e64f47e42974",
+      "size": 1935,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/aff07ab6177ebbda28a73dbf7cf0e64f47e42974"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/mass",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "703396181b456cdc499e01a86ad6fc02e7c177ae",
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/trees/703396181b456cdc499e01a86ad6fc02e7c177ae"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/mass/MVMASS.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "32490d9f9d91c482223caeb1ee9ea64be04a079d",
+      "size": 5020,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/32490d9f9d91c482223caeb1ee9ea64be04a079d"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/msindex",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9a2eb32ade47a0ac96dc4ba0c8e3136e6ee37328",
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/trees/9a2eb32ade47a0ac96dc4ba0c8e3136e6ee37328"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/msindex/BoundedPriorityQueue.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "701426cb9bd08fa29b59d0832e981815109c22fa",
+      "size": 2882,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/701426cb9bd08fa29b59d0832e981815109c22fa"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/msindex/DimensionWeightingStrategy.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9cad425268f48f0deb59d0d082872a594e55a17e",
+      "size": 109,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/9cad425268f48f0deb59d0d082872a594e55a17e"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/msindex/MSIndex.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e50641c69e7387fb09830c6d937b230e068fefe7",
+      "size": 8859,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/e50641c69e7387fb09830c6d937b230e068fefe7"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/msindex/MinimumBoundingRectangle.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7295a0e51f5014b73c0ebe3e6a5ee3b4e872b3e5",
+      "size": 8516,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/7295a0e51f5014b73c0ebe3e6a5ee3b4e872b3e5"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/msindex/segmentation",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "11e2b835a2b636ef76b0d49341df892583ae4d59",
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/trees/11e2b835a2b636ef76b0d49341df892583ae4d59"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/msindex/segmentation/AdhocSegment.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "69d94476206eb06b2c7956f08b50f45540a2c4ab",
+      "size": 2555,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/69d94476206eb06b2c7956f08b50f45540a2c4ab"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/msindex/segmentation/EquiDepthSegment.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "231352518286064ab14cc2e4b6730506f380cdde",
+      "size": 2281,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/231352518286064ab14cc2e4b6730506f380cdde"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/msindex/segmentation/EquiLengthSegment.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b3c4b85558dd3a94cefccaa04bc0fddae186fbf",
+      "size": 1577,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/1b3c4b85558dd3a94cefccaa04bc0fddae186fbf"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/msindex/segmentation/FalSegment.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3db935f67e40e031093d3524777d2e0aa8356557",
+      "size": 3557,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/3db935f67e40e031093d3524777d2e0aa8356557"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/msindex/segmentation/GreedySegment.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cf4cff0b0e39e60779a0ac4f49f4f49d4b2a824f",
+      "size": 6168,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/cf4cff0b0e39e60779a0ac4f49f4f49d4b2a824f"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/msindex/segmentation/NoSegment.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "395c46e19473498e7aea37e4e9ddc0dcb6368d05",
+      "size": 1315,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/395c46e19473498e7aea37e4e9ddc0dcb6368d05"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/msindex/segmentation/SegmentMethods.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "69ff8cb7636bfd21de5a5a7992d4acf883dff2c5",
+      "size": 206,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/69ff8cb7636bfd21de5a5a7992d4acf883dff2c5"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/msindex/segmentation/Segmentation.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c050537b942e12e91a534335abf2a97ecb7756bb",
+      "size": 3991,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/c050537b942e12e91a534335abf2a97ecb7756bb"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/msindex/segmentation/SingletonSegment.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "195cccbbbeefdaf3111997cd503b63f6a20f5049",
+      "size": 1643,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/195cccbbbeefdaf3111997cd503b63f6a20f5049"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/stindex",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6f1aee390c7b9d58c452ac0a8ba22f6ccd4ec3e3",
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/trees/6f1aee390c7b9d58c452ac0a8ba22f6ccd4ec3e3"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/stindex/DavidFalSegment.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cd266439e65c868bba74dbb06939f89687710f47",
+      "size": 5383,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/cd266439e65c868bba74dbb06939f89687710f47"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/stindex/MultivariateSTIndex.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b2c8281e53a3c4a4b0edf1345ea8df935ac4017",
+      "size": 2032,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/1b2c8281e53a3c4a4b0edf1345ea8df935ac4017"
+    },
+    {
+      "path": "src/main/java/io/github/algorithms/stindex/STIndex.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1059392f3f02e8c0dfd42c421e7fca2a91aa1746",
+      "size": 4419,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/1059392f3f02e8c0dfd42c421e7fca2a91aa1746"
+    },
+    {
+      "path": "src/main/java/io/github/io",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f05314f439df9591c1edd6f30d11d5016ce7d4c7",
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/trees/f05314f439df9591c1edd6f30d11d5016ce7d4c7"
+    },
+    {
+      "path": "src/main/java/io/github/io/DataLoader.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2740e3450b24aa48f9e9fc1db79ded284511e629",
+      "size": 3365,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/2740e3450b24aa48f9e9fc1db79ded284511e629"
+    },
+    {
+      "path": "src/main/java/io/github/io/DataManager.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3952551d0439ef93b1e4752d151625f3a4338024",
+      "size": 5925,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/3952551d0439ef93b1e4752d151625f3a4338024"
+    },
+    {
+      "path": "src/main/java/io/github/io/DatasetParser.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3c42311336ce1199deb38b11eb3219274bafaed4",
+      "size": 6331,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/3c42311336ce1199deb38b11eb3219274bafaed4"
+    },
+    {
+      "path": "src/main/java/io/github/io/WorkloadGenerator.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bdef56315fffee0d112e1171bb21aad4751c150c",
+      "size": 3551,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/bdef56315fffee0d112e1171bb21aad4751c150c"
+    },
+    {
+      "path": "src/main/java/io/github/sandboxes",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "eac8396640b7259d79028071f6790dc66d59e9f1",
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/trees/eac8396640b7259d79028071f6790dc66d59e9f1"
+    },
+    {
+      "path": "src/main/java/io/github/sandboxes/MultivariateSegmentsTest.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "src/main/java/io/github/utils",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ecbdd7295952f4aced2e2662b40b0122941b494b",
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/trees/ecbdd7295952f4aced2e2662b40b0122941b494b"
+    },
+    {
+      "path": "src/main/java/io/github/utils/CandidateMVSubsequence.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1a43f1c0440dad959690b98adc32a34a43d57728",
+      "size": 2835,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/1a43f1c0440dad959690b98adc32a34a43d57728"
+    },
+    {
+      "path": "src/main/java/io/github/utils/CandidateSegment.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0070f254992c54e8bed12121fabc6c2dacbab178",
+      "size": 5348,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/0070f254992c54e8bed12121fabc6c2dacbab178"
+    },
+    {
+      "path": "src/main/java/io/github/utils/CandidateSubsequence.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a9c143a1442b0e283b9fd2ff3627b8a1c7cf5d31",
+      "size": 2081,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/a9c143a1442b0e283b9fd2ff3627b8a1c7cf5d31"
+    },
+    {
+      "path": "src/main/java/io/github/utils/DFTUtils.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "67eec0a9a7b1c9b3431e30fe09e975f8ed52b419",
+      "size": 19500,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/67eec0a9a7b1c9b3431e30fe09e975f8ed52b419"
+    },
+    {
+      "path": "src/main/java/io/github/utils/DistanceBound.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f069d7e0e3e956dc682584bddff49a9394e2a021",
+      "size": 317,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/f069d7e0e3e956dc682584bddff49a9394e2a021"
+    },
+    {
+      "path": "src/main/java/io/github/utils/FourierTrail.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ebb865b5a58c71102f3c27f94efd12feafe17a4",
+      "size": 411,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/5ebb865b5a58c71102f3c27f94efd12feafe17a4"
+    },
+    {
+      "path": "src/main/java/io/github/utils/KMeans.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c4d4b6655f0b0bd09cbacad130d2619515e78b60",
+      "size": 3347,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/c4d4b6655f0b0bd09cbacad130d2619515e78b60"
+    },
+    {
+      "path": "src/main/java/io/github/utils/LandmarkMBR.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd77ebf443c28bebf81d9fb3191d61de803000f6",
+      "size": 6863,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/dd77ebf443c28bebf81d9fb3191d61de803000f6"
+    },
+    {
+      "path": "src/main/java/io/github/utils/LandmarkPortfolio.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c92098f3730685e0b59580f0a3ea0a1a495efe5d",
+      "size": 1456,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/c92098f3730685e0b59580f0a3ea0a1a495efe5d"
+    },
+    {
+      "path": "src/main/java/io/github/utils/Parameters.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aed6adf3445c19d5db46fdac6eb1e84314161229",
+      "size": 16844,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/aed6adf3445c19d5db46fdac6eb1e84314161229"
+    },
+    {
+      "path": "src/main/java/io/github/utils/Range.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "feff22d1ad9e181d38f5ea3d64cce4434ff04ed4",
+      "size": 1454,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/feff22d1ad9e181d38f5ea3d64cce4434ff04ed4"
+    },
+    {
+      "path": "src/main/java/io/github/utils/RunningThreshold.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2988628fc671cf64ea9a8948d4ae930637a5991",
+      "size": 793,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/a2988628fc671cf64ea9a8948d4ae930637a5991"
+    },
+    {
+      "path": "src/main/java/io/github/utils/SSEntry.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "59d1a737dfa0fb7419689f810da2eeca2cde8318",
+      "size": 362,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/59d1a737dfa0fb7419689f810da2eeca2cde8318"
+    },
+    {
+      "path": "src/main/java/io/github/utils/Tuple2.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "20fad84b2e4cffde91c8f1335bab1aac3dae79a4",
+      "size": 473,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/20fad84b2e4cffde91c8f1335bab1aac3dae79a4"
+    },
+    {
+      "path": "src/main/java/io/github/utils/Tuple3.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9b81403867937a320061bd226f8ad7dca317a14a",
+      "size": 584,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/9b81403867937a320061bd226f8ad7dca317a14a"
+    },
+    {
+      "path": "src/main/java/io/github/utils/lib.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "221eb09ae11dd784c606bd4693c98183642ee8a7",
+      "size": 12279,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/221eb09ae11dd784c606bd4693c98183642ee8a7"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "457e8ed99a1f1ee5c1e1706804be1327d8336960",
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/trees/457e8ed99a1f1ee5c1e1706804be1327d8336960"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/Context.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eec2ca69b75d3b0d2ff58e9ba1a8ced314e240ed",
+      "size": 2591,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/eec2ca69b75d3b0d2ff58e9ba1a8ced314e240ed"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/Entry.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f7ba18195de2aeda5b16c2c6ec24c51da693d1bb",
+      "size": 1059,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/f7ba18195de2aeda5b16c2c6ec24c51da693d1bb"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/EntryFactory.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "25e79a0e4590a3058c3ee8d0358b285f45450d67",
+      "size": 248,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/25e79a0e4590a3058c3ee8d0358b285f45450d67"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/Factory.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e4fa629a09cd08e9096a73ad8ab517ce8667b155",
+      "size": 491,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/e4fa629a09cd08e9096a73ad8ab517ce8667b155"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/ImageSaver.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "382d08e70c7778505d67d8c8f379f87c44ad111e",
+      "size": 1024,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/382d08e70c7778505d67d8c8f379f87c44ad111e"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/Iterables.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "abd7b7330aa5c77f8135ea6c8f5fcda696fd78ec",
+      "size": 2637,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/abd7b7330aa5c77f8135ea6c8f5fcda696fd78ec"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/Leaf.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66fc8812c3bea3ebd77434001f3be8d5796ee8b6",
+      "size": 645,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/66fc8812c3bea3ebd77434001f3be8d5796ee8b6"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/LeafFactory.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "05aa0e06fa1eb8d2a8bf3828c8236e62e156ac75",
+      "size": 298,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/05aa0e06fa1eb8d2a8bf3828c8236e62e156ac75"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/Node.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1d863d433a866bd7c52e55d771b9ad5e93c92578",
+      "size": 591,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/1d863d433a866bd7c52e55d771b9ad5e93c92578"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/NodePosition.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e12a8d728da86144dcd417f48e408bceb5cbac4e",
+      "size": 854,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/e12a8d728da86144dcd417f48e408bceb5cbac4e"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/NonLeaf.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2981d831d5c308d850e6453877c693ec6571c3b8",
+      "size": 650,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/2981d831d5c308d850e6453877c693ec6571c3b8"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/NonLeafFactory.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ceffd7008a3b4ef3b8c50c1489aa71d8d02de35f",
+      "size": 318,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/ceffd7008a3b4ef3b8c50c1489aa71d8d02de35f"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/RTree.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd640c48b53b8f5f359e5609ca95ac32a9ee3b9b",
+      "size": 34301,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/dd640c48b53b8f5f359e5609ca95ac32a9ee3b9b"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/RectangleDepth.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ee657f5714ffe2011bed082812fa681d92f1457",
+      "size": 447,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/3ee657f5714ffe2011bed082812fa681d92f1457"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/Search.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "70cf665c7c808485a096a61b61f99b67a3790ebf",
+      "size": 4670,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/70cf665c7c808485a096a61b61f99b67a3790ebf"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/Selector.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f2d7fbff626dd3f9a9dc9e5587f9ba78eb9ba53",
+      "size": 806,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/5f2d7fbff626dd3f9a9dc9e5587f9ba78eb9ba53"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/SelectorMinimalOverlapVolume.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b4e4d3d9a2609a777ebd2ffbc51968de9ced6a02",
+      "size": 743,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/b4e4d3d9a2609a777ebd2ffbc51968de9ced6a02"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/SelectorMinimalVolumeIncrease.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e5cf38c7e7615cfada2d091ba9956e1049c267c",
+      "size": 771,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/4e5cf38c7e7615cfada2d091ba9956e1049c267c"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/SelectorRStar.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4d3f226a4e95bcf61bb748fee13cfc2a16593502",
+      "size": 823,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/4d3f226a4e95bcf61bb748fee13cfc2a16593502"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/Splitter.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "49dcc69573b267aac4c1872ed3d24afc5558f784",
+      "size": 1039,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/49dcc69573b267aac4c1872ed3d24afc5558f784"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/SplitterQuadratic.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e45990f05774b39228a9c2291626d879f38a79b",
+      "size": 4756,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/8e45990f05774b39228a9c2291626d879f38a79b"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/SplitterRStar.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dbdc07f51b6be6cb1b0258257d534c2de8a4eb4e",
+      "size": 3952,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/dbdc07f51b6be6cb1b0258257d534c2de8a4eb4e"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/Visitor.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eb82fd14f2392eba97587c74602db4c4e2ed4046",
+      "size": 270,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/eb82fd14f2392eba97587c74602db4c4e2ed4046"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/Visualizer.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "82d83cffa084f9054f56999e96eba5d09cd402d0",
+      "size": 4800,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/82d83cffa084f9054f56999e96eba5d09cd402d0"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/geometry",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "72cbed3e338216a8323ad706023a50cee7f2c263",
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/trees/72cbed3e338216a8323ad706023a50cee7f2c263"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/geometry/Geometry.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c54d44f0887adf597ad576b94d0f613da6b79fe0",
+      "size": 1311,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/c54d44f0887adf597ad576b94d0f613da6b79fe0"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/geometry/Group.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5fbc53e37f27c84a11391818929703fe25bf4941",
+      "size": 487,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/5fbc53e37f27c84a11391818929703fe25bf4941"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/geometry/HasGeometry.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "73f9cb0f3e59d186a1adcaf68719becb3babd504",
+      "size": 105,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/73f9cb0f3e59d186a1adcaf68719becb3babd504"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/geometry/ListPair.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "164d4c26aaf20af8571c3019c10e697cb60ea744",
+      "size": 1096,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/164d4c26aaf20af8571c3019c10e697cb60ea744"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/geometry/Point.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "23b55af62a69ea38faa99974d3e2e0dd31aaf76f",
+      "size": 666,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/23b55af62a69ea38faa99974d3e2e0dd31aaf76f"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/geometry/Rectangle.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99fc4e79ab9629be3742facbde362ca4b9073817",
+      "size": 1981,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/99fc4e79ab9629be3742facbde362ca4b9073817"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/geometry/internal",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8e1e950285d0b5d227b6c109b329c83b9b84b920",
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/trees/8e1e950285d0b5d227b6c109b329c83b9b84b920"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/geometry/internal/GeometryUtil.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6cf08677817cdfef95df1ea3ce45f27f7d809f61",
+      "size": 3454,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/6cf08677817cdfef95df1ea3ce45f27f7d809f61"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/geometry/internal/PointDouble.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "81f85b03d49c311936ee5a1e09911c0b3447faf9",
+      "size": 2082,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/81f85b03d49c311936ee5a1e09911c0b3447faf9"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/geometry/internal/RectangleDouble.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "543c4f450e66d10fe3cbbe40e311c1fbd5c74f29",
+      "size": 4080,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/543c4f450e66d10fe3cbbe40e311c1fbd5c74f29"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/internal",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f1653d63a8e1048e1e3f99cf2a5f7a1c3a73b8af",
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/trees/f1653d63a8e1048e1e3f99cf2a5f7a1c3a73b8af"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/internal/Comparators.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7dc8070fc2bc235757f44b5e9193afb5bec10eb4",
+      "size": 3541,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/7dc8070fc2bc235757f44b5e9193afb5bec10eb4"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/internal/EntryDefault.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d6417d7bb4dddee2d339e5daa05095b16718736e",
+      "size": 2381,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/d6417d7bb4dddee2d339e5daa05095b16718736e"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/internal/FactoryDefault.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4d8e3a75810b5e82a37cc1285c9f6119d42cb260",
+      "size": 1083,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/4d8e3a75810b5e82a37cc1285c9f6119d42cb260"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/internal/LeafDefault.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e441212fb215767de77bb61c3f2ca78ac963a1a6",
+      "size": 1662,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/e441212fb215767de77bb61c3f2ca78ac963a1a6"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/internal/LeafHelper.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "62a3c948e7dbf0df2376a5b05d41ecfefd30e873",
+      "size": 2877,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/62a3c948e7dbf0df2376a5b05d41ecfefd30e873"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/internal/NodeAndEntries.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9923f01e7307b19960e1270795a07fd9058bce0",
+      "size": 1567,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/d9923f01e7307b19960e1270795a07fd9058bce0"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/internal/NonLeafDefault.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00ee4dcdeaf5c567a178041ed4d20ed333b49dd4",
+      "size": 1855,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/00ee4dcdeaf5c567a178041ed4d20ed333b49dd4"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/internal/NonLeafHelper.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fdc98925654e8a7cf703c09815f495e45ff3e7ac",
+      "size": 4858,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/fdc98925654e8a7cf703c09815f495e45ff3e7ac"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/internal/Serializer.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ec2d2768e51bc5e724b781d98f3882783762363",
+      "size": 464,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/3ec2d2768e51bc5e724b781d98f3882783762363"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/internal/Util.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2bda252788e9b06649ba2196f0c79e7005858da1",
+      "size": 2983,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/2bda252788e9b06649ba2196f0c79e7005858da1"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/internal/util",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f1102e039ca185b0d328dcaf56cefbd0b4ef7c1a",
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/trees/f1102e039ca185b0d328dcaf56cefbd0b4ef7c1a"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/internal/util/BoundedPriorityQueue.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ebc40e92e0b96f96e6de3c519b016055edd0d421",
+      "size": 2953,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/ebc40e92e0b96f96e6de3c519b016055edd0d421"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/internal/util/ObjectsHelper.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df4402b9e0f4310b367b9237070140e839d58a51",
+      "size": 618,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/df4402b9e0f4310b367b9237070140e839d58a51"
+    },
+    {
+      "path": "src/main/java/io/github/utils/rtreemulti/internal/util/Pair.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1367e2544aaf61333f03125323a375dbf2acd3ee",
+      "size": 353,
+      "url": "https://api.github.com/repos/JdHondt/MS-Index/git/blobs/1367e2544aaf61333f03125323a375dbf2acd3ee"
+    }
+  ],
+  "truncated": false
+}

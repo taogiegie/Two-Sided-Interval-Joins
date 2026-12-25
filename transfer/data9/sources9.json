@@ -1,0 +1,156 @@
+{
+  "ETTm1.csv": {
+    "bytes": 10360719,
+    "domain": "ett",
+    "sha256": "6ce1759b1a18e3328421d5d75fadcb316c449fcd7cec32820c8dafda71986c9e",
+    "urls": [
+      "https://raw.githubusercontent.com/zhouhaoyi/ETDataset/1d16c8f4f943005d613b5bc962e9eeb06058cf07/ETT-small/ETTm1.csv",
+      "https://raw.githubusercontent.com/zhouhaoyi/ETDataset/main/ETT-small/ETTm1.csv"
+    ]
+  },
+  "ETTm2.csv": {
+    "bytes": 9677236,
+    "domain": "ett",
+    "sha256": "db973ca252c6410a30d0469b13d696cf919648d0f3fd588c60f03fdbdbadd1fd",
+    "urls": [
+      "https://raw.githubusercontent.com/zhouhaoyi/ETDataset/1d16c8f4f943005d613b5bc962e9eeb06058cf07/ETT-small/ETTm2.csv",
+      "https://raw.githubusercontent.com/zhouhaoyi/ETDataset/main/ETT-small/ETTm2.csv"
+    ]
+  },
+  "bj.zip": {
+    "bytes": 8192212,
+    "domain": "bj",
+    "sha256": "b04da438b2f331ac0ffd45aebdfec0d20d2367feb5f6948c4b1f7ce1191e33c4",
+    "urls": [
+      "https://archive.ics.uci.edu/static/public/501/beijing+multi+site+air+quality+data.zip"
+    ]
+  },
+  "spot-ADA.zip": {
+    "bytes": 1704789,
+    "domain": "market",
+    "sha256": "f65615b5c4244ef885484c372def227b8c127f062050dd4da090a6dea61f076e",
+    "urls": [
+      "https://data.binance.vision/data/spot/monthly/klines/ADAUSDT/1m/ADAUSDT-1m-2024-01.zip"
+    ]
+  },
+  "spot-BNB.zip": {
+    "bytes": 1652756,
+    "domain": "market",
+    "sha256": "6bc9948753f7ef4b109782e893b7178ee66fdb0a699452cb3b79fb2e8034a8be",
+    "urls": [
+      "https://data.binance.vision/data/spot/monthly/klines/BNBUSDT/1m/BNBUSDT-1m-2024-01.zip"
+    ]
+  },
+  "spot-BTC.zip": {
+    "bytes": 2169570,
+    "domain": "market",
+    "sha256": "40b78258091a468f8756843f207f5913eafc1d6e756c40a78711320d93fa5e75",
+    "urls": [
+      "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2024-01.zip"
+    ]
+  },
+  "spot-DOGE.zip": {
+    "bytes": 1709774,
+    "domain": "market",
+    "sha256": "1f905dccf4bd37ac6f8fc5453a3ff062564ce12b685bb0303dc4c7907af3b576",
+    "urls": [
+      "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/1m/DOGEUSDT-1m-2024-01.zip"
+    ]
+  },
+  "spot-ETH.zip": {
+    "bytes": 2050101,
+    "domain": "market",
+    "sha256": "2fb2c9b77365183f77e185de3578de2f3be5fefe433d7c0564f033f968d5e23c",
+    "urls": [
+      "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/1m/ETHUSDT-1m-2024-01.zip"
+    ]
+  },
+  "spot-LTC.zip": {
+    "bytes": 1694215,
+    "domain": "market",
+    "sha256": "c98a6732eb1d3c8940edf42c2595be0dcc7e13e171ea0b87e92cc74c5163f66b",
+    "urls": [
+      "https://data.binance.vision/data/spot/monthly/klines/LTCUSDT/1m/LTCUSDT-1m-2024-01.zip"
+    ]
+  },
+  "spot-SOL.zip": {
+    "bytes": 1794905,
+    "domain": "market",
+    "sha256": "8cd5f9de14cfc4df6be0ca8d3a31312dfcb73e8708a43bd0771f72362e6801a1",
+    "urls": [
+      "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/1m/SOLUSDT-1m-2024-01.zip"
+    ]
+  },
+  "spot-XRP.zip": {
+    "bytes": 1616439,
+    "domain": "market",
+    "sha256": "7307c945202ff1ca4c7253cafd0eb32c7fb386f6affc626b05085dcca8bc6ab1",
+    "urls": [
+      "https://data.binance.vision/data/spot/monthly/klines/XRPUSDT/1m/XRPUSDT-1m-2024-01.zip"
+    ]
+  },
+  "um-ADA.zip": {
+    "bytes": 1593737,
+    "domain": "market",
+    "sha256": "18a21b063cf5338666aea1049126f4e34f41af828ffba8a4bf3199a0f9f42981",
+    "urls": [
+      "https://data.binance.vision/data/futures/um/monthly/klines/ADAUSDT/1m/ADAUSDT-1m-2024-01.zip"
+    ]
+  },
+  "um-BNB.zip": {
+    "bytes": 1655989,
+    "domain": "market",
+    "sha256": "a3afc4ef24e04af6f868f8415826ed600e7c2f9898e5e88dd1287cb6b55aca54",
+    "urls": [
+      "https://data.binance.vision/data/futures/um/monthly/klines/BNBUSDT/1m/BNBUSDT-1m-2024-01.zip"
+    ]
+  },
+  "um-BTC.zip": {
+    "bytes": 1898532,
+    "domain": "market",
+    "sha256": "21eeac04a76a7a35b10467e5e752fb2f8cff77cdeb57df6b50a23ce8d69bb190",
+    "urls": [
+      "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2024-01.zip"
+    ]
+  },
+  "um-DOGE.zip": {
+    "bytes": 1718596,
+    "domain": "market",
+    "sha256": "8c14611d5e997acc3ba80622718dcc1074b501c9021617efab1da6c5d06c7459",
+    "urls": [
+      "https://data.binance.vision/data/futures/um/monthly/klines/DOGEUSDT/1m/DOGEUSDT-1m-2024-01.zip"
+    ]
+  },
+  "um-ETH.zip": {
+    "bytes": 1918758,
+    "domain": "market",
+    "sha256": "7fa68ec5fedc6eef175ed0af6e9f252062f6ceaca016106c265e6e4b724b5ef2",
+    "urls": [
+      "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/1m/ETHUSDT-1m-2024-01.zip"
+    ]
+  },
+  "um-LTC.zip": {
+    "bytes": 1634616,
+    "domain": "market",
+    "sha256": "3662a9356d2d5020b4d25f19357cc9140533b49fa1156f5b42e3c654589b721d",
+    "urls": [
+      "https://data.binance.vision/data/futures/um/monthly/klines/LTCUSDT/1m/LTCUSDT-1m-2024-01.zip"
+    ]
+  },
+  "um-SOL.zip": {
+    "bytes": 1698240,
+    "domain": "market",
+    "sha256": "7f24af8fea65040962f7fc73c8d61fb6128c583e9d6c555d6ccca96b4d50995a",
+    "urls": [
+      "https://data.binance.vision/data/futures/um/monthly/klines/SOLUSDT/1m/SOLUSDT-1m-2024-01.zip"
+    ]
+  },
+  "um-XRP.zip": {
+    "bytes": 1669307,
+    "domain": "market",
+    "sha256": "9d0623c5b5d6e13e8dc5698383b317af8f46a3fe9d587fc9d01236a309f7993f",
+    "urls": [
+      "https://data.binance.vision/data/futures/um/monthly/klines/XRPUSDT/1m/XRPUSDT-1m-2024-01.zip"
+    ]
+  }
+}

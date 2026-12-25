@@ -1,0 +1,588 @@
+{
+  "Grid": [
+    5465,
+    4226,
+    411,
+    11041,
+    6210,
+    1341,
+    2925,
+    17602,
+    737,
+    1049,
+    792,
+    6047,
+    339,
+    1377,
+    4187,
+    541,
+    5708,
+    5037,
+    21518,
+    844,
+    33171,
+    1293,
+    851,
+    16230,
+    10368,
+    1260,
+    2233,
+    3165,
+    1030,
+    7366
+  ],
+  "Strip": [
+    200,
+    164,
+    191,
+    146,
+    149,
+    150,
+    204,
+    173,
+    82,
+    133,
+    196,
+    180,
+    139,
+    117,
+    141,
+    239,
+    197,
+    186,
+    257,
+    210,
+    226,
+    238,
+    166,
+    255,
+    257,
+    250,
+    176,
+    184,
+    154,
+    203
+  ],
+  "runs": [
+    {
+      "method": "Strip31",
+      "rep": 1,
+      "candidate": 0.11071153171360493,
+      "total": 0.2757281195372343,
+      "verify": 0.16501658782362938,
+      "candidates": 4262
+    },
+    {
+      "method": "cuVSflat",
+      "rep": 1,
+      "candidate": 0.37923708371818066,
+      "total": 1.169254426844418,
+      "verify": 0.7900173431262374,
+      "candidates": 130956
+    },
+    {
+      "method": "Strip1",
+      "rep": 1,
+      "candidate": 0.113352470099926,
+      "total": 0.35652266070246696,
+      "verify": 0.24317019060254097,
+      "candidates": 8497
+    },
+    {
+      "method": "CP",
+      "rep": 1,
+      "candidate": 0.10249475110322237,
+      "total": 1.0064753526821733,
+      "verify": 0.9039806015789509,
+      "candidates": 174364
+    },
+    {
+      "method": "GEMM",
+      "rep": 1,
+      "candidate": 0.22546305693686008,
+      "total": 1.0267505552619696,
+      "verify": 0.8012874983251095,
+      "candidates": 130953
+    },
+    {
+      "method": "Strip3",
+      "rep": 1,
+      "candidate": 0.12918423395603895,
+      "total": 0.3481751810759306,
+      "verify": 0.21899094711989164,
+      "candidates": 7002
+    },
+    {
+      "method": "Packet",
+      "rep": 1,
+      "candidate": 1.117349736392498,
+      "total": 1.6724840654060245,
+      "verify": 0.5551343290135264,
+      "candidates": 78488
+    },
+    {
+      "method": "Strip15",
+      "rep": 1,
+      "candidate": 0.1386066908016801,
+      "total": 0.3086672546342015,
+      "verify": 0.17006056383252144,
+      "candidates": 4736
+    },
+    {
+      "method": "Strip0",
+      "rep": 1,
+      "candidate": 0.08614196628332138,
+      "total": 0.34937326796352863,
+      "verify": 0.26323130168020725,
+      "candidates": 10044
+    },
+    {
+      "method": "cuVSrange",
+      "rep": 1,
+      "candidate": 0.2091709515079856,
+      "total": 0.9793933806940913,
+      "verify": 0.7702224291861057,
+      "candidates": 130953
+    },
+    {
+      "method": "Grid",
+      "rep": 1,
+      "candidate": 0.10911635961383581,
+      "total": 1.0312733352184296,
+      "verify": 0.9221569756045938,
+      "candidates": 174364
+    },
+    {
+      "method": "PacketSieve",
+      "rep": 1,
+      "candidate": 1.1812086710706353,
+      "total": 1.3665649574249983,
+      "verify": 0.18535628635436296,
+      "candidates": 6014
+    },
+    {
+      "method": "Strip7",
+      "rep": 1,
+      "candidate": 0.11156810447573662,
+      "total": 0.2979003768414259,
+      "verify": 0.18633227236568928,
+      "candidates": 5563
+    },
+    {
+      "method": "Packet",
+      "rep": 2,
+      "candidate": 1.1008442239835858,
+      "total": 1.6585974367335439,
+      "verify": 0.557753212749958,
+      "candidates": 78488
+    },
+    {
+      "method": "Strip1",
+      "rep": 2,
+      "candidate": 0.10187315847724676,
+      "total": 0.34304969385266304,
+      "verify": 0.24117653537541628,
+      "candidates": 8497
+    },
+    {
+      "method": "CP",
+      "rep": 2,
+      "candidate": 0.09061036817729473,
+      "total": 0.9764291755855083,
+      "verify": 0.8858188074082136,
+      "candidates": 174364
+    },
+    {
+      "method": "PacketSieve",
+      "rep": 2,
+      "candidate": 1.0862727891653776,
+      "total": 1.2811073791235685,
+      "verify": 0.19483458995819092,
+      "candidates": 6014
+    },
+    {
+      "method": "Grid",
+      "rep": 2,
+      "candidate": 0.10165448859333992,
+      "total": 1.023824218660593,
+      "verify": 0.9221697300672531,
+      "candidates": 174364
+    },
+    {
+      "method": "Strip15",
+      "rep": 2,
+      "candidate": 0.10284316539764404,
+      "total": 0.273076755926013,
+      "verify": 0.17023359052836895,
+      "candidates": 4736
+    },
+    {
+      "method": "Strip3",
+      "rep": 2,
+      "candidate": 0.09484251216053963,
+      "total": 0.3107362249866128,
+      "verify": 0.21589371282607317,
+      "candidates": 7002
+    },
+    {
+      "method": "cuVSrange",
+      "rep": 2,
+      "candidate": 0.21281068585813046,
+      "total": 0.9732183124870062,
+      "verify": 0.7604076266288757,
+      "candidates": 130953
+    },
+    {
+      "method": "Strip31",
+      "rep": 2,
+      "candidate": 0.11256357654929161,
+      "total": 0.2729880027472973,
+      "verify": 0.16042442619800568,
+      "candidates": 4262
+    },
+    {
+      "method": "Strip7",
+      "rep": 2,
+      "candidate": 0.10723244585096836,
+      "total": 0.29668032191693783,
+      "verify": 0.18944787606596947,
+      "candidates": 5563
+    },
+    {
+      "method": "Strip0",
+      "rep": 2,
+      "candidate": 0.09713879600167274,
+      "total": 0.3587208157405257,
+      "verify": 0.261582019738853,
+      "candidates": 10044
+    },
+    {
+      "method": "GEMM",
+      "rep": 2,
+      "candidate": 0.19120800774544477,
+      "total": 0.9410418160259724,
+      "verify": 0.7498338082805276,
+      "candidates": 130953
+    },
+    {
+      "method": "cuVSflat",
+      "rep": 2,
+      "candidate": 0.3804053235799074,
+      "total": 1.1357824886217713,
+      "verify": 0.7553771650418639,
+      "candidates": 130956
+    },
+    {
+      "method": "cuVSflat",
+      "rep": 3,
+      "candidate": 0.37875816132873297,
+      "total": 1.1503249825909734,
+      "verify": 0.7715668212622404,
+      "candidates": 130956
+    },
+    {
+      "method": "cuVSrange",
+      "rep": 3,
+      "candidate": 0.2196789924055338,
+      "total": 0.9737238148227334,
+      "verify": 0.7540448224171996,
+      "candidates": 130953
+    },
+    {
+      "method": "Packet",
+      "rep": 3,
+      "candidate": 1.0847549196332693,
+      "total": 1.6367203034460545,
+      "verify": 0.5519653838127851,
+      "candidates": 78488
+    },
+    {
+      "method": "Strip1",
+      "rep": 3,
+      "candidate": 0.1018580636009574,
+      "total": 0.34606956876814365,
+      "verify": 0.24421150516718626,
+      "candidates": 8497
+    },
+    {
+      "method": "Grid",
+      "rep": 3,
+      "candidate": 0.1110132522881031,
+      "total": 1.037855625152588,
+      "verify": 0.9268423728644848,
+      "candidates": 174364
+    },
+    {
+      "method": "PacketSieve",
+      "rep": 3,
+      "candidate": 1.4323364282026887,
+      "total": 1.6276286449283361,
+      "verify": 0.19529221672564745,
+      "candidates": 6014
+    },
+    {
+      "method": "CP",
+      "rep": 3,
+      "candidate": 0.1024241941049695,
+      "total": 1.0761914206668735,
+      "verify": 0.973767226561904,
+      "candidates": 174364
+    },
+    {
+      "method": "GEMM",
+      "rep": 3,
+      "candidate": 0.19355524983257055,
+      "total": 0.9792354861274362,
+      "verify": 0.7856802362948656,
+      "candidates": 130953
+    },
+    {
+      "method": "Strip15",
+      "rep": 3,
+      "candidate": 0.11936305835843086,
+      "total": 0.30036985222250223,
+      "verify": 0.18100679386407137,
+      "candidates": 4736
+    },
+    {
+      "method": "Strip0",
+      "rep": 3,
+      "candidate": 0.0894214240834117,
+      "total": 0.3683654749765992,
+      "verify": 0.2789440508931875,
+      "candidates": 10044
+    },
+    {
+      "method": "Strip31",
+      "rep": 3,
+      "candidate": 0.09928810503333807,
+      "total": 0.269214971922338,
+      "verify": 0.16992686688899994,
+      "candidates": 4262
+    },
+    {
+      "method": "Strip3",
+      "rep": 3,
+      "candidate": 0.12621495220810175,
+      "total": 0.3451578225940466,
+      "verify": 0.21894287038594484,
+      "candidates": 7002
+    },
+    {
+      "method": "Strip7",
+      "rep": 3,
+      "candidate": 0.09315106365829706,
+      "total": 0.2800794318318367,
+      "verify": 0.18692836817353964,
+      "candidates": 5563
+    },
+    {
+      "method": "Strip31",
+      "rep": 4,
+      "candidate": 0.12473523244261742,
+      "total": 0.28552496805787086,
+      "verify": 0.16078973561525345,
+      "candidates": 4262
+    },
+    {
+      "method": "Grid",
+      "rep": 4,
+      "candidate": 0.10405794996768236,
+      "total": 1.0380957471206784,
+      "verify": 0.9340377971529961,
+      "candidates": 174364
+    },
+    {
+      "method": "cuVSflat",
+      "rep": 4,
+      "candidate": 0.3986736834049225,
+      "total": 1.1493196915835142,
+      "verify": 0.7506460081785917,
+      "candidates": 130956
+    },
+    {
+      "method": "Strip7",
+      "rep": 4,
+      "candidate": 0.11813521385192871,
+      "total": 0.30625058244913816,
+      "verify": 0.18811536859720945,
+      "candidates": 5563
+    },
+    {
+      "method": "cuVSrange",
+      "rep": 4,
+      "candidate": 0.21683259680867195,
+      "total": 1.0557623850181699,
+      "verify": 0.8389297882094979,
+      "candidates": 130953
+    },
+    {
+      "method": "Strip1",
+      "rep": 4,
+      "candidate": 0.09835418593138456,
+      "total": 0.34250226244330406,
+      "verify": 0.2441480765119195,
+      "candidates": 8497
+    },
+    {
+      "method": "Strip15",
+      "rep": 4,
+      "candidate": 0.11755104176700115,
+      "total": 0.30113977938890457,
+      "verify": 0.18358873762190342,
+      "candidates": 4736
+    },
+    {
+      "method": "GEMM",
+      "rep": 4,
+      "candidate": 0.19537594448775053,
+      "total": 1.0046346364542842,
+      "verify": 0.8092586919665337,
+      "candidates": 130953
+    },
+    {
+      "method": "PacketSieve",
+      "rep": 4,
+      "candidate": 1.1518029430881143,
+      "total": 1.3512569842860103,
+      "verify": 0.199454041197896,
+      "candidates": 6014
+    },
+    {
+      "method": "Packet",
+      "rep": 4,
+      "candidate": 1.107873379252851,
+      "total": 1.6639165822416544,
+      "verify": 0.5560432029888034,
+      "candidates": 78488
+    },
+    {
+      "method": "Strip3",
+      "rep": 4,
+      "candidate": 0.09693371504545212,
+      "total": 0.3071092627942562,
+      "verify": 0.2101755477488041,
+      "candidates": 7002
+    },
+    {
+      "method": "CP",
+      "rep": 4,
+      "candidate": 0.0827817665413022,
+      "total": 1.014477476477623,
+      "verify": 0.9316957099363208,
+      "candidates": 174364
+    },
+    {
+      "method": "Strip0",
+      "rep": 4,
+      "candidate": 0.12619457580149174,
+      "total": 0.3922582184895873,
+      "verify": 0.26606364268809557,
+      "candidates": 10044
+    },
+    {
+      "method": "Strip0",
+      "rep": 5,
+      "candidate": 0.09048513229936361,
+      "total": 0.3539165332913399,
+      "verify": 0.26343140099197626,
+      "candidates": 10044
+    },
+    {
+      "method": "Strip7",
+      "rep": 5,
+      "candidate": 0.08923218213021755,
+      "total": 0.2767659528180957,
+      "verify": 0.18753377068787813,
+      "candidates": 5563
+    },
+    {
+      "method": "Strip15",
+      "rep": 5,
+      "candidate": 0.09439676627516747,
+      "total": 0.26417744625359774,
+      "verify": 0.16978067997843027,
+      "candidates": 4736
+    },
+    {
+      "method": "Strip3",
+      "rep": 5,
+      "candidate": 0.11362253688275814,
+      "total": 0.33216178696602583,
+      "verify": 0.2185392500832677,
+      "candidates": 7002
+    },
+    {
+      "method": "Strip1",
+      "rep": 5,
+      "candidate": 0.09831202309578657,
+      "total": 0.34461807925254107,
+      "verify": 0.2463060561567545,
+      "candidates": 8497
+    },
+    {
+      "method": "GEMM",
+      "rep": 5,
+      "candidate": 0.1909587811678648,
+      "total": 0.9586621336638927,
+      "verify": 0.767703352496028,
+      "candidates": 130953
+    },
+    {
+      "method": "Packet",
+      "rep": 5,
+      "candidate": 1.1530224345624447,
+      "total": 1.7150943158194423,
+      "verify": 0.5620718812569976,
+      "candidates": 78488
+    },
+    {
+      "method": "CP",
+      "rep": 5,
+      "candidate": 0.10105167422443628,
+      "total": 0.9998553209006786,
+      "verify": 0.8988036466762424,
+      "candidates": 174364
+    },
+    {
+      "method": "cuVSflat",
+      "rep": 5,
+      "candidate": 0.3832438178360462,
+      "total": 1.1813407773151994,
+      "verify": 0.7980969594791532,
+      "candidates": 130956
+    },
+    {
+      "method": "cuVSrange",
+      "rep": 5,
+      "candidate": 0.23612009920179844,
+      "total": 0.992485792376101,
+      "verify": 0.7563656931743026,
+      "candidates": 130953
+    },
+    {
+      "method": "Strip31",
+      "rep": 5,
+      "candidate": 0.10320132318884134,
+      "total": 0.26080730464309454,
+      "verify": 0.1576059814542532,
+      "candidates": 4262
+    },
+    {
+      "method": "PacketSieve",
+      "rep": 5,
+      "candidate": 1.1345338691025972,
+      "total": 1.3200045255944133,
+      "verify": 0.18547065649181604,
+      "candidates": 6014
+    },
+    {
+      "method": "Grid",
+      "rep": 5,
+      "candidate": 0.09660967532545328,
+      "total": 1.0214539831504226,
+      "verify": 0.9248443078249693,
+      "candidates": 174364
+    }
+  ]
+}

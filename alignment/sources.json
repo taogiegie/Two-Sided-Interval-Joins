@@ -1,0 +1,342 @@
+{
+  "d002": {
+    "sha256": "7996d30b453a6438d39f0059547b8ef50669f9f084111d05bfec694a14b59a2c",
+    "size": 32186728,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/derivatives/sub-002/eeg/sub-002_task-eyesclosed_eeg.set"
+  },
+  "d003": {
+    "sha256": "6689383d189c2469b9f9786d2e0487d92cc215ca1eb1f729a792ed51ad9a9f9c",
+    "size": 13076664,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/derivatives/sub-003/eeg/sub-003_task-eyesclosed_eeg.set"
+  },
+  "d006": {
+    "sha256": "3b87b043aa7540910d7b9e4b871e1f11af1f2437ee2f1cfb6f6b14d86f36ee04",
+    "size": 26945984,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/derivatives/sub-006/eeg/sub-006_task-eyesclosed_eeg.set"
+  },
+  "d007": {
+    "sha256": "d1aa601da8b8ecdf4f3ae7be1857aaca414209d2791b3cfdf02630a9258cfa1e",
+    "size": 32640632,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/derivatives/sub-007/eeg/sub-007_task-eyesclosed_eeg.set"
+  },
+  "d011": {
+    "sha256": "5f99ea3575b9b2f5c33f1c091d27c7a2119b105feab11dfbfa5187b764f6a998",
+    "size": 32788688,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/derivatives/sub-011/eeg/sub-011_task-eyesclosed_eeg.set"
+  },
+  "d020": {
+    "sha256": "31ad3071940f98dc3abe7fb6079f2fbb65d4c07f7e81c9c318bd719035533050",
+    "size": 35272512,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/derivatives/sub-020/eeg/sub-020_task-eyesclosed_eeg.set"
+  },
+  "d021": {
+    "sha256": "f5cee362ad4f1b7c7983bec413fbeff2813ad53c120663c2b62ae228f87abe65",
+    "size": 39179520,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/derivatives/sub-021/eeg/sub-021_task-eyesclosed_eeg.set"
+  },
+  "d024": {
+    "sha256": "20f9c037debb0a5123e50ddb23a9c724902573d9730ddf313d347154806468f2",
+    "size": 32362568,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/derivatives/sub-024/eeg/sub-024_task-eyesclosed_eeg.set"
+  },
+  "d025": {
+    "sha256": "9f69af89ee60139680ee1255d8133433da3d858e786c88d34b698b89883f1c48",
+    "size": 29160688,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/derivatives/sub-025/eeg/sub-025_task-eyesclosed_eeg.set"
+  },
+  "d028": {
+    "sha256": "456cef7bceecea7d73aa05204d40462939c46c0d587f727c2d258a872e766197",
+    "size": 34842544,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/derivatives/sub-028/eeg/sub-028_task-eyesclosed_eeg.set"
+  },
+  "d030": {
+    "sha256": "52ac5b13f2b9f63404d3ed9fa441f62cdcb007e18d0536d3948d2d6219ea415b",
+    "size": 23616688,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/derivatives/sub-030/eeg/sub-030_task-eyesclosed_eeg.set"
+  },
+  "d031": {
+    "sha256": "b3aa5706a8105488c1804ebd3af84e0feb3617f60fd919fbc118cc1a5b3c93c5",
+    "size": 48977152,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/derivatives/sub-031/eeg/sub-031_task-eyesclosed_eeg.set"
+  },
+  "d032": {
+    "sha256": "85df1c92af6da493a20aff8714ebe54b50a9ce0067800b2879141d225a8e38f1",
+    "size": 34006464,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/derivatives/sub-032/eeg/sub-032_task-eyesclosed_eeg.set"
+  },
+  "d033": {
+    "sha256": "d84c49e0663506d46db48c6862d1591b88df3d15d50e0e51da73a87e138fb3dd",
+    "size": 30047768,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/derivatives/sub-033/eeg/sub-033_task-eyesclosed_eeg.set"
+  },
+  "d035": {
+    "sha256": "09deb5d9eab734e989c4c38d0296763b3697ab93ed46445f1a0fabf3fca964de",
+    "size": 31571112,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/derivatives/sub-035/eeg/sub-035_task-eyesclosed_eeg.set"
+  },
+  "d037": {
+    "sha256": "9921624e8bd740202cbb116a23f66fe9258378998bd0032bfefa47b7bf9d35d9",
+    "size": 31538736,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/derivatives/sub-037/eeg/sub-037_task-eyesclosed_eeg.set"
+  },
+  "d042": {
+    "sha256": "88aed8afce7b3ffc2ff879713c5dcf95048c3583691c01d7bef850fc680c294b",
+    "size": 41001992,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/derivatives/sub-042/eeg/sub-042_task-eyesclosed_eeg.set"
+  },
+  "d044": {
+    "sha256": "89f84d55abd8ca9d37fae77bd5735956f4f98fcc72a8e9d8e33b9881499eb422",
+    "size": 35770656,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/derivatives/sub-044/eeg/sub-044_task-eyesclosed_eeg.set"
+  },
+  "d045": {
+    "sha256": "06872ef2c34385452a7bb106acfc2c773b88a72898e27554b822568ed6ac3e3b",
+    "size": 36267832,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/derivatives/sub-045/eeg/sub-045_task-eyesclosed_eeg.set"
+  },
+  "d056": {
+    "sha256": "9a8fbb0923d836bd5aa29010124828f794648beb4b52eabf7c046e4586b41ba3",
+    "size": 33755288,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/derivatives/sub-056/eeg/sub-056_task-eyesclosed_eeg.set"
+  },
+  "d057": {
+    "sha256": "4a0b8095a0f0f75ffb65ba96d1555c50a3e2522d53f71013957d3a287322e800",
+    "size": 32324112,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/derivatives/sub-057/eeg/sub-057_task-eyesclosed_eeg.set"
+  },
+  "d060": {
+    "sha256": "fe203229a97787a46cecde4d8e1abfe90b60183b65e99e35393793bff8e76adf",
+    "size": 31878360,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/derivatives/sub-060/eeg/sub-060_task-eyesclosed_eeg.set"
+  },
+  "d066": {
+    "sha256": "cd323034017eea41f5c9ecc1f7535a30c0326f59e1c4d85bf3a6cec7ab8bda52",
+    "size": 23431728,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/derivatives/sub-066/eeg/sub-066_task-eyesclosed_eeg.set"
+  },
+  "d067": {
+    "sha256": "d7e2b5f66437c30643ad28ca8730c4b1b7b5bbb6037ab38249f8d29d78bdba8f",
+    "size": 26111736,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/derivatives/sub-067/eeg/sub-067_task-eyesclosed_eeg.set"
+  },
+  "d070": {
+    "sha256": "9f50e2e825a33961ffed6f6da35d942de20c92268feafdecd610bad188781faf",
+    "size": 19469064,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/derivatives/sub-070/eeg/sub-070_task-eyesclosed_eeg.set"
+  },
+  "d071": {
+    "sha256": "73639ad2c30a4d33305640fef7da944699cb80fbf205f51991e55294bef7fe79",
+    "size": 26371896,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/derivatives/sub-071/eeg/sub-071_task-eyesclosed_eeg.set"
+  },
+  "d074": {
+    "sha256": "323d400ad2e18106de90ca7ed5192deaa7d8b8f3e2aa3188f13744db3e3acbaf",
+    "size": 43190576,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/derivatives/sub-074/eeg/sub-074_task-eyesclosed_eeg.set"
+  },
+  "d075": {
+    "sha256": "98d0bffea203d140f1385a41c219e9f5bc3e6b71ad89c3c825e61a7875e0c271",
+    "size": 31865608,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/derivatives/sub-075/eeg/sub-075_task-eyesclosed_eeg.set"
+  },
+  "d080": {
+    "sha256": "a8dd6fccc53a582fdd3278995edd654bb39aafffb92d20eb1dca803328328991",
+    "size": 38969512,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/derivatives/sub-080/eeg/sub-080_task-eyesclosed_eeg.set"
+  },
+  "d081": {
+    "sha256": "22352b2257891716a26e8787b812e4ff11df389abde1bb4f2554662def9b0c72",
+    "size": 35109744,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/derivatives/sub-081/eeg/sub-081_task-eyesclosed_eeg.set"
+  },
+  "d083": {
+    "sha256": "8cd414126e564a2d0e34bf622a69602e8f378d3e8dd16612a9b7d303823eab88",
+    "size": 37050784,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/derivatives/sub-083/eeg/sub-083_task-eyesclosed_eeg.set"
+  },
+  "d085": {
+    "sha256": "3498d4a95aeb30d28034a7713b480e450fb3fc04faa0df17a94672122d5bf6e9",
+    "size": 23872736,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/derivatives/sub-085/eeg/sub-085_task-eyesclosed_eeg.set"
+  },
+  "d086": {
+    "sha256": "7e5e1da143fff33cd62b88735a358b1b05a388e1d775c8c8fe23c0544babe2e5",
+    "size": 24714304,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/derivatives/sub-086/eeg/sub-086_task-eyesclosed_eeg.set"
+  },
+  "d088": {
+    "sha256": "f34f5e7e62dad1a4722acf5b007dc1f2744018fff3d5f5fa5caa1872c61debc3",
+    "size": 33421328,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/derivatives/sub-088/eeg/sub-088_task-eyesclosed_eeg.set"
+  },
+  "r002": {
+    "sha256": "3178a7b0cc07799857f564eb236cc835cf479bb161cf7745b0427bf8c08c7818",
+    "size": 31770832,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/sub-002/eeg/sub-002_task-eyesclosed_eeg.set"
+  },
+  "r003": {
+    "sha256": "c8de6b9bfd868ed8f4d522a74a0c957a41fc9ac412a9563fe387d45dce500252",
+    "size": 12330832,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/sub-003/eeg/sub-003_task-eyesclosed_eeg.set"
+  },
+  "r006": {
+    "sha256": "8133ce66a41337db9f83950fbbaff1b91b7ac69d6fddedc5ea2253c83e461ffb",
+    "size": 25530832,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/sub-006/eeg/sub-006_task-eyesclosed_eeg.set"
+  },
+  "r007": {
+    "sha256": "e1ccd926fbda0309db58ec60b4b6fa32d9ef7493e6f8ecb6e769777454c31c21",
+    "size": 30810816,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/sub-007/eeg/sub-007_task-eyesclosed_eeg.set"
+  },
+  "r011": {
+    "sha256": "61ce09c19b8e4265304ec1853cccf57b1ae4bea14a734a3b20555a4fa68c2a18",
+    "size": 30910816,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/sub-011/eeg/sub-011_task-eyesclosed_eeg.set"
+  },
+  "r020": {
+    "sha256": "a30fef22f00cfb2de436d56b5206149974b7ffbce93340c2d3fc496fc45e72bf",
+    "size": 34818848,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/sub-020/eeg/sub-020_task-eyesclosed_eeg.set"
+  },
+  "r021": {
+    "sha256": "e9d1b195784fd1b1188ce7ba4af414cde05f5d185c5298680bae51e4ca7e80ca",
+    "size": 36978848,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/sub-021/eeg/sub-021_task-eyesclosed_eeg.set"
+  },
+  "r024": {
+    "sha256": "ca36ebf4ec191e56c318d352be065b879260711e298711abc647046d58cf16a7",
+    "size": 30746848,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/sub-024/eeg/sub-024_task-eyesclosed_eeg.set"
+  },
+  "r025": {
+    "sha256": "5c874121c531d2221e9d4d60c1a387bdc77a35be7a176e2ab9832aef77fa63d6",
+    "size": 27982848,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/sub-025/eeg/sub-025_task-eyesclosed_eeg.set"
+  },
+  "r028": {
+    "sha256": "65b8776d2cecc851fb539296aff211bfa30c9c12e5234bf9fc73584d4f21552c",
+    "size": 33106848,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/sub-028/eeg/sub-028_task-eyesclosed_eeg.set"
+  },
+  "r030": {
+    "sha256": "53f5e142a805f05e3986beed8ab27065628fc61c64c359831d1322ddb25b34bd",
+    "size": 22330848,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/sub-030/eeg/sub-030_task-eyesclosed_eeg.set"
+  },
+  "r031": {
+    "sha256": "931223a59ff74c555c282e3a72cd788a7753eccba0f8aff37a8cad788377601c",
+    "size": 46318848,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/sub-031/eeg/sub-031_task-eyesclosed_eeg.set"
+  },
+  "r032": {
+    "sha256": "6df8416f89161ab707f5e4adf33aedab3524a834b0e46fa1a28db69cc8722ffc",
+    "size": 34242848,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/sub-032/eeg/sub-032_task-eyesclosed_eeg.set"
+  },
+  "r033": {
+    "sha256": "2b0e80a11eea30ce3913f34ad5bcc2cdedda66298969ebfa143fd61247218970",
+    "size": 28330816,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/sub-033/eeg/sub-033_task-eyesclosed_eeg.set"
+  },
+  "r035": {
+    "sha256": "e7ab2657bb5c389f808c669ccc22c4268ce48fb42d41ff3a5b9ebc405e9fa087",
+    "size": 30330816,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/sub-035/eeg/sub-035_task-eyesclosed_eeg.set"
+  },
+  "r037": {
+    "sha256": "f5893131a1b9f868d78fd8406a3235d6165e82fa78ecd6bcf4046fcaa9a9b92d",
+    "size": 31130816,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/sub-037/eeg/sub-037_task-eyesclosed_eeg.set"
+  },
+  "r042": {
+    "sha256": "99065672f54de793fdf1dd581c69d776c4f3ebb39d49a4bcde12c1e4aaac0a88",
+    "size": 39050816,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/sub-042/eeg/sub-042_task-eyesclosed_eeg.set"
+  },
+  "r044": {
+    "sha256": "a76981615b74026a877c2a43f21a85f277c40b5efc23248c88be144667ce09c5",
+    "size": 35310848,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/sub-044/eeg/sub-044_task-eyesclosed_eeg.set"
+  },
+  "r045": {
+    "sha256": "68207ae36e35ca7644ee365e112c0e001ced55c97f24cd491297d1da5fa7c413",
+    "size": 34554848,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/sub-045/eeg/sub-045_task-eyesclosed_eeg.set"
+  },
+  "r056": {
+    "sha256": "7a0e6feb17a637038fd14603eab68496f6d6ce214e43eac4df84fc228009da18",
+    "size": 35462848,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/sub-056/eeg/sub-056_task-eyesclosed_eeg.set"
+  },
+  "r057": {
+    "sha256": "08b3b16322d9693c739d4a1aef9968124cbcecc4fb6ff5b2368c14641e005de7",
+    "size": 31906848,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/sub-057/eeg/sub-057_task-eyesclosed_eeg.set"
+  },
+  "r060": {
+    "sha256": "2e39d4c53b43d1b10f4358d2949107d7ead119ab2727476aed09ae00d50e1b1b",
+    "size": 30106848,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/sub-060/eeg/sub-060_task-eyesclosed_eeg.set"
+  },
+  "r066": {
+    "sha256": "82022e582b6828730f582981ed7009298a9a0498f38a10eef94130634104c821",
+    "size": 22090816,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/sub-066/eeg/sub-066_task-eyesclosed_eeg.set"
+  },
+  "r067": {
+    "sha256": "b6e340cc59365f5ef9ab9ba0be5d6e22c4425a06d5c36d155198de71fc729483",
+    "size": 25770832,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/sub-067/eeg/sub-067_task-eyesclosed_eeg.set"
+  },
+  "r070": {
+    "sha256": "72b9190a22e6f22e6bcaba38688fa670a0bd1ee4d3d1304ed67f9e753ec92aeb",
+    "size": 19210816,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/sub-070/eeg/sub-070_task-eyesclosed_eeg.set"
+  },
+  "r071": {
+    "sha256": "4a342ead6feb45de53021432de83b72a3281cae9c33adfb6eabf31904b87d369",
+    "size": 24990816,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/sub-071/eeg/sub-071_task-eyesclosed_eeg.set"
+  },
+  "r074": {
+    "sha256": "fc2ac9b56246a397e42a4b158fddaeb59236f6761c35aca003ef524600a4fbf9",
+    "size": 43176648,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/sub-074/eeg/sub-074_task-eyesclosed_eeg.set"
+  },
+  "r075": {
+    "sha256": "36b420fb87429ec20e2ccd307d4e52c93f41a082be305380582e5bc5352f3612",
+    "size": 30094848,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/sub-075/eeg/sub-075_task-eyesclosed_eeg.set"
+  },
+  "r080": {
+    "sha256": "c5855058ece8f6dd1e92d7ee45e9652f070792c503419739b8e8fc22e5f598dd",
+    "size": 37282848,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/sub-080/eeg/sub-080_task-eyesclosed_eeg.set"
+  },
+  "r081": {
+    "sha256": "fed2ff70966f48bb0d1d14603db9804691ea4676a321aa7ddbbbd89b1e237cda",
+    "size": 33226848,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/sub-081/eeg/sub-081_task-eyesclosed_eeg.set"
+  },
+  "r083": {
+    "sha256": "3bd1bdc966d13070a9c31096e4f4a21feea04d2609c43e2c5928adf988370c71",
+    "size": 36574848,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/sub-083/eeg/sub-083_task-eyesclosed_eeg.set"
+  },
+  "r085": {
+    "sha256": "10220e189e1353f8585660d7930a73b30ba80763920dfe06be81af187629be27",
+    "size": 22690848,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/sub-085/eeg/sub-085_task-eyesclosed_eeg.set"
+  },
+  "r086": {
+    "sha256": "b0d8591f2ea895e36641ab69f54fae5ebed28ec6bc7ab62100eb919ba03dd38a",
+    "size": 26270848,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/sub-086/eeg/sub-086_task-eyesclosed_eeg.set"
+  },
+  "r088": {
+    "sha256": "4ec75c4fcaa022ff52c882cd149b573fff675108fca78c30c77247450f74fd6c",
+    "size": 31810816,
+    "url": "https://s3.amazonaws.com/openneuro.org/ds004504/sub-088/eeg/sub-088_task-eyesclosed_eeg.set"
+  }
+}

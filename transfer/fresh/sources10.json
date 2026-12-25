@@ -1,0 +1,290 @@
+{
+  "spot-AAVE-2024-10.zip": {
+    "bytes": 1666374,
+    "checksum_sha256": "b75551c40c9dcc09f9cbcdcd2915f490a9b399bac14454f74995584be6ea04cf",
+    "sha256": "63c201a7bc8b857048a0f53790adacffb9590fd7cb57a1d616373f1ef2fa1f2e",
+    "url": "https://data.binance.vision/data/spot/monthly/klines/AAVEUSDT/1m/AAVEUSDT-1m-2024-10.zip"
+  },
+  "spot-AAVE-2024-11.zip": {
+    "bytes": 1727107,
+    "checksum_sha256": "0881aef7a30de0275e99c6c15176de26dd7dfd0970259b58771ebfdd87543838",
+    "sha256": "528b7a3b2430b0d106687a7a695119ff77d3c970d44bd9f5bb69dddd405ac358",
+    "url": "https://data.binance.vision/data/spot/monthly/klines/AAVEUSDT/1m/AAVEUSDT-1m-2024-11.zip"
+  },
+  "spot-AAVE-2024-12.zip": {
+    "bytes": 1879470,
+    "checksum_sha256": "350d5c505b5f4a10bc5c6cb9bf6817e88104b7159c5367f6f7bbcf1e7c38eafb",
+    "sha256": "a0e9e3df832450a8c73d16ffff7ee36961916bdc5e77274b9f39f869fc0ad8d7",
+    "url": "https://data.binance.vision/data/spot/monthly/klines/AAVEUSDT/1m/AAVEUSDT-1m-2024-12.zip"
+  },
+  "spot-ARB-2024-10.zip": {
+    "bytes": 1659712,
+    "checksum_sha256": "b1cf664ee8c4d4cc0aba981aeba7d3fcbe99b636abe76d85d20d31b8d9171dfd",
+    "sha256": "1f3be9330f6c9b566e8ef57949a4a2e4be3469117a33ad82de0e8eddeb802bfc",
+    "url": "https://data.binance.vision/data/spot/monthly/klines/ARBUSDT/1m/ARBUSDT-1m-2024-10.zip"
+  },
+  "spot-ARB-2024-11.zip": {
+    "bytes": 1716363,
+    "checksum_sha256": "457a746f2c7e104e6d83e358114d89e48341ee0631c08e9876ab18ddd3d3b54b",
+    "sha256": "e65457f2e6611b6fe4114478c3d68d7c15c6ab77da6febb6ea88b89a11064867",
+    "url": "https://data.binance.vision/data/spot/monthly/klines/ARBUSDT/1m/ARBUSDT-1m-2024-11.zip"
+  },
+  "spot-ARB-2024-12.zip": {
+    "bytes": 1781953,
+    "checksum_sha256": "3f881dd26210724ca0b2d7a58e761718724e8a089b50412313db4224e26cda1d",
+    "sha256": "7cd5629eb5eb25c444a08c2c3793bddfe1282f8b62ec2e1555b006bc6b220ef6",
+    "url": "https://data.binance.vision/data/spot/monthly/klines/ARBUSDT/1m/ARBUSDT-1m-2024-12.zip"
+  },
+  "spot-ETC-2024-10.zip": {
+    "bytes": 1268722,
+    "checksum_sha256": "238a141fabfd89fd5a74ab40f041ef72a3055bf60b6ab4ac4bc0a202030b26ab",
+    "sha256": "9aaf8d8468dbc9a72c7fb3fe9cbd03e7c62ed689a854e965fde600dfe31b28fb",
+    "url": "https://data.binance.vision/data/spot/monthly/klines/ETCUSDT/1m/ETCUSDT-1m-2024-10.zip"
+  },
+  "spot-ETC-2024-11.zip": {
+    "bytes": 1484056,
+    "checksum_sha256": "e1b355c3f8fd7881511595ec596e653d037156a60830c55eefcb2d2a8fff4381",
+    "sha256": "dea4a4ccd5ef3947b22c40a00bdb8c164d072ee79eab2f4cdadbc4a710909fbe",
+    "url": "https://data.binance.vision/data/spot/monthly/klines/ETCUSDT/1m/ETCUSDT-1m-2024-11.zip"
+  },
+  "spot-ETC-2024-12.zip": {
+    "bytes": 1585005,
+    "checksum_sha256": "069b2e4e0061cb3a3d7a0be2b5c96843c5a13e97899aa69cb57c3bc3b1497c02",
+    "sha256": "573c822aec6ab9c9ebae8155c674f87d8dcb1de12568968de5ab02965ddd7984",
+    "url": "https://data.binance.vision/data/spot/monthly/klines/ETCUSDT/1m/ETCUSDT-1m-2024-12.zip"
+  },
+  "spot-FIL-2024-10.zip": {
+    "bytes": 1559406,
+    "checksum_sha256": "08f5db4732e5d6281a23f10db588fd77e86f3361038df4d5fbac9b8a13a9ef0b",
+    "sha256": "503f34022835bb7640fbc85c72e0869539a8ad7d564034b0a84641942126b164",
+    "url": "https://data.binance.vision/data/spot/monthly/klines/FILUSDT/1m/FILUSDT-1m-2024-10.zip"
+  },
+  "spot-FIL-2024-11.zip": {
+    "bytes": 1668641,
+    "checksum_sha256": "dee53d90036dcb4b34d51231afb9e2201641c305d02c6a02973cc442cc07061e",
+    "sha256": "e016aecabdca3cc14c0969e7a9d22b2a0a1798eb7691d3d1345be7d6ac0af42a",
+    "url": "https://data.binance.vision/data/spot/monthly/klines/FILUSDT/1m/FILUSDT-1m-2024-11.zip"
+  },
+  "spot-FIL-2024-12.zip": {
+    "bytes": 1773114,
+    "checksum_sha256": "9ba9d17892e90e3292f3e66658d6daad32f8986a681311e7bed4ac66746cdc4a",
+    "sha256": "2acb3439628526767d3757691fd6a26c9c5273547f30aca6d27da966201fdd01",
+    "url": "https://data.binance.vision/data/spot/monthly/klines/FILUSDT/1m/FILUSDT-1m-2024-12.zip"
+  },
+  "spot-INJ-2024-10.zip": {
+    "bytes": 1451226,
+    "checksum_sha256": "b9864fbffdb1a3537d8b9c54a51e66511f6ca803c34f04e0bab6eb896eb14962",
+    "sha256": "083212880be1a96fd5ba9b33caf4dc8f4830fc27617800dbc7ccec81d78d713a",
+    "url": "https://data.binance.vision/data/spot/monthly/klines/INJUSDT/1m/INJUSDT-1m-2024-10.zip"
+  },
+  "spot-INJ-2024-11.zip": {
+    "bytes": 1525178,
+    "checksum_sha256": "7aeb54fff4b3b5d737f9355cb9b7fe80925a651b6770bf74eafe9abfc1742fce",
+    "sha256": "24a9e5fa40f01867df0f8d6c1debe758ab4ac00b1d9ed4db48ea51ab61e12338",
+    "url": "https://data.binance.vision/data/spot/monthly/klines/INJUSDT/1m/INJUSDT-1m-2024-11.zip"
+  },
+  "spot-INJ-2024-12.zip": {
+    "bytes": 1561483,
+    "checksum_sha256": "8512e5f1b4b676ff2025dac93f1557859743ca3d0da3a81689d5bec4246b106d",
+    "sha256": "a1d64af962abac9263a0df456aa1dc526664368e9a20891dff28eca182d6d709",
+    "url": "https://data.binance.vision/data/spot/monthly/klines/INJUSDT/1m/INJUSDT-1m-2024-12.zip"
+  },
+  "spot-OP-2024-10.zip": {
+    "bytes": 1581824,
+    "checksum_sha256": "07c7da8978bf2deb5fda09fa88f12ec9aeb54cc7a84bc043113aabc104033d6c",
+    "sha256": "5b8777fa689790daad256be77f456d1b95ca930fcdbc61d2b56cedd778e1c940",
+    "url": "https://data.binance.vision/data/spot/monthly/klines/OPUSDT/1m/OPUSDT-1m-2024-10.zip"
+  },
+  "spot-OP-2024-11.zip": {
+    "bytes": 1664509,
+    "checksum_sha256": "775db5dab738b91844d150e36ba238cc8cc0d1aa1c9eeff04935e55d8950f56c",
+    "sha256": "6fc297591a5b38ef3094a753f99cc2c06df626728a297e4a341f1109c6a471c5",
+    "url": "https://data.binance.vision/data/spot/monthly/klines/OPUSDT/1m/OPUSDT-1m-2024-11.zip"
+  },
+  "spot-OP-2024-12.zip": {
+    "bytes": 1718371,
+    "checksum_sha256": "5d83dd7a4a0f83d8458a7480ed6d3cdb31f436622c191264f1a87eeb76643074",
+    "sha256": "c77452a29ebbddc32a85b123fa5bf97f4ef963f332baa6f326ddcb24bb1e55c9",
+    "url": "https://data.binance.vision/data/spot/monthly/klines/OPUSDT/1m/OPUSDT-1m-2024-12.zip"
+  },
+  "spot-SUI-2024-10.zip": {
+    "bytes": 1850043,
+    "checksum_sha256": "a820714f3f19726be90f8a16775dd06d1a88b20d44227be1b13ced25e31130e4",
+    "sha256": "7a138a7d80a10d53a25dd7e0e8402953db723da31fcd8d2d89c8486b20443b8c",
+    "url": "https://data.binance.vision/data/spot/monthly/klines/SUIUSDT/1m/SUIUSDT-1m-2024-10.zip"
+  },
+  "spot-SUI-2024-11.zip": {
+    "bytes": 1834902,
+    "checksum_sha256": "bf7a67b86f667756e1f0765f68fcbcdca03720c5ef3af2e4ee6e01e587882027",
+    "sha256": "9d10faf97e508b91ea592ca860cfde04a51e9983075aa076ae676aa74c62b88e",
+    "url": "https://data.binance.vision/data/spot/monthly/klines/SUIUSDT/1m/SUIUSDT-1m-2024-11.zip"
+  },
+  "spot-SUI-2024-12.zip": {
+    "bytes": 1903016,
+    "checksum_sha256": "be2a409be47d62d7dc037bae8fff1eaea22959caf4865b1d2d9f01679e1fc146",
+    "sha256": "d2819ca1319fa23ac0cba5a7c94b72c7f87868940c4174471da7132664a34159",
+    "url": "https://data.binance.vision/data/spot/monthly/klines/SUIUSDT/1m/SUIUSDT-1m-2024-12.zip"
+  },
+  "spot-XLM-2024-10.zip": {
+    "bytes": 1188544,
+    "checksum_sha256": "29a78e5881526a7119b521b9caca0ebcdc0bb4af33e8101a7acdad60575fb2e9",
+    "sha256": "8efe12d472df0555c9428d82a3ce6c05fc9012a0069801559bf3ba4a9da94bc9",
+    "url": "https://data.binance.vision/data/spot/monthly/klines/XLMUSDT/1m/XLMUSDT-1m-2024-10.zip"
+  },
+  "spot-XLM-2024-11.zip": {
+    "bytes": 1524124,
+    "checksum_sha256": "2c3713b76338bf94902db8dad3c2e8a179db51d4fca015ed5e0ecf7e6e3487a7",
+    "sha256": "a374c511de981c359b4b46ef51ea36ff8725c565e28f00f2cd5ad2541b69134b",
+    "url": "https://data.binance.vision/data/spot/monthly/klines/XLMUSDT/1m/XLMUSDT-1m-2024-11.zip"
+  },
+  "spot-XLM-2024-12.zip": {
+    "bytes": 1647841,
+    "checksum_sha256": "5af1e80b1f9e208ce017d0c928805df784885b72477913a14ce29393b6748b02",
+    "sha256": "2b16f30c2af3a09715a40af0e950f95c6261da5d080df4109093f423454e9683",
+    "url": "https://data.binance.vision/data/spot/monthly/klines/XLMUSDT/1m/XLMUSDT-1m-2024-12.zip"
+  },
+  "um-AAVE-2024-10.zip": {
+    "bytes": 1462747,
+    "checksum_sha256": "a53daab9ac0a31587d444061dd8eed1d64e3627a1a2b0ce46b3fc0e40ba9fd5f",
+    "sha256": "2b07e66bba5248165cd42dbadf08e741af197fbbbb0df288b39b4bf4a0c64306",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/AAVEUSDT/1m/AAVEUSDT-1m-2024-10.zip"
+  },
+  "um-AAVE-2024-11.zip": {
+    "bytes": 1488013,
+    "checksum_sha256": "c55f45a7428effafa5a9347a4e49bb409a3379c6d0e9d55bfe42124dfba4ff10",
+    "sha256": "9f8247dd402dc5c2165fb43763d85c495046053374c9649faa315877c9f1f358",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/AAVEUSDT/1m/AAVEUSDT-1m-2024-11.zip"
+  },
+  "um-AAVE-2024-12.zip": {
+    "bytes": 1622784,
+    "checksum_sha256": "0438fbdb40c84f5b9014b82a9e9d0a710337369e6e8bc71357eac7004ddd1363",
+    "sha256": "58235bd8647df2cac401aeb0d092554e8a2bc3b108ac59781edd3d5e41fbe1cd",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/AAVEUSDT/1m/AAVEUSDT-1m-2024-12.zip"
+  },
+  "um-ARB-2024-10.zip": {
+    "bytes": 1666448,
+    "checksum_sha256": "ea88304f1b6ff01e477d87f86b19738ca6ac80d6e3bc8c2f3ea36d5ef03b7230",
+    "sha256": "98de92d0db31408304e42815221e47ee0162fa55cc15e1a7ffdb34c7774aeee2",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ARBUSDT/1m/ARBUSDT-1m-2024-10.zip"
+  },
+  "um-ARB-2024-11.zip": {
+    "bytes": 1721846,
+    "checksum_sha256": "267349c2f2f5781516c1273f455ab3ae290f76932265bbfc84baac822bd79cec",
+    "sha256": "3a8081250167f7d01791b33e1c196c906f30afae0846b3efba0aa91e17fbeb73",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ARBUSDT/1m/ARBUSDT-1m-2024-11.zip"
+  },
+  "um-ARB-2024-12.zip": {
+    "bytes": 1797558,
+    "checksum_sha256": "8f1ed9d9347e6bd24fa0534cb219b215d5d74fb949479784b4486771173a2008",
+    "sha256": "1e74ad02eeda071962b4bc1b2ccd20d8ccd51f4a68bbbb1273a9a527b9001f05",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ARBUSDT/1m/ARBUSDT-1m-2024-12.zip"
+  },
+  "um-ETC-2024-10.zip": {
+    "bytes": 1598394,
+    "checksum_sha256": "b1a681d6e381f3c71e730bfe9c2654c99b0c558e855a66efe74e51bf846adbec",
+    "sha256": "2c05ebaee4b97d190ab2e93ddb8946a773a6d2e3027f3211281a5f177bd10779",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETCUSDT/1m/ETCUSDT-1m-2024-10.zip"
+  },
+  "um-ETC-2024-11.zip": {
+    "bytes": 1670652,
+    "checksum_sha256": "2233bab9fe724cbe194e9f7ce3cf2e85509004b1c7d61ee76bc7e28a26bed7d3",
+    "sha256": "f021e3b05a364cc89d9b98e0d908021e03c16304a127a83c9896ef6f2aa44473",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETCUSDT/1m/ETCUSDT-1m-2024-11.zip"
+  },
+  "um-ETC-2024-12.zip": {
+    "bytes": 1751460,
+    "checksum_sha256": "4cf6fe41141debb451f24c8e89fc31e2149ab9604406b46ae6a31c3ad2515529",
+    "sha256": "d250475da415a2399d63a5b7e1bd65844dee27af3f3876c27d79433950a00981",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETCUSDT/1m/ETCUSDT-1m-2024-12.zip"
+  },
+  "um-FIL-2024-10.zip": {
+    "bytes": 1461440,
+    "checksum_sha256": "7a94a077b06bda93a041abcdc8fa44f3eeb628022081724cf6c7e6c61785284d",
+    "sha256": "343866d96c046d5dda27bd927b4f612f7019d99260364e0fd146bbfd51bf03f4",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/FILUSDT/1m/FILUSDT-1m-2024-10.zip"
+  },
+  "um-FIL-2024-11.zip": {
+    "bytes": 1518572,
+    "checksum_sha256": "57740373b2436b0a1ce1b30c609986fa11ecd8f2e8db99066552468027e5ded0",
+    "sha256": "b90536a7b62d143d8fbe399aa6a4c11281048b0d5802d1d8bf8ed6b95ed5518a",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/FILUSDT/1m/FILUSDT-1m-2024-11.zip"
+  },
+  "um-FIL-2024-12.zip": {
+    "bytes": 1610243,
+    "checksum_sha256": "08e17724e2f4a900b32aa6027ffdbef4512472bf787bae33d4b69644ca47deb3",
+    "sha256": "98330ecffa26bdc6d725e664875ef43643e2e095756b1ef320664706bb590fb2",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/FILUSDT/1m/FILUSDT-1m-2024-12.zip"
+  },
+  "um-INJ-2024-10.zip": {
+    "bytes": 1639750,
+    "checksum_sha256": "65e93dc1baadb50db1f561bcb6ae43a91e5e079b2fddf33e24013e8b35892ed8",
+    "sha256": "c6c748728e68ce55642576f6cbc6d0d642a2415b771bff580bf6ad97e8b55c3d",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/INJUSDT/1m/INJUSDT-1m-2024-10.zip"
+  },
+  "um-INJ-2024-11.zip": {
+    "bytes": 1638489,
+    "checksum_sha256": "b7f3d70a31514a57e527ae9e57dcfc7772c3b2a829ade1eb2a7b0b8fa6995923",
+    "sha256": "8f6b2755b5b6aceb4bf438a0c0db73d6624af4949d9076aae17dae6025fa88e9",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/INJUSDT/1m/INJUSDT-1m-2024-11.zip"
+  },
+  "um-INJ-2024-12.zip": {
+    "bytes": 1684781,
+    "checksum_sha256": "3b977e5eade7807a29ab8bcd99255bf5a1a94bd717db0a875bdfd698b06111f1",
+    "sha256": "1ba72dbebd812deda3daa8329cb889e151632fe199037c309e93bc1059acb6a1",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/INJUSDT/1m/INJUSDT-1m-2024-12.zip"
+  },
+  "um-OP-2024-10.zip": {
+    "bytes": 1735013,
+    "checksum_sha256": "7701079c3d1d97703b413a15a5d0ddc992f2d007ccef3936e650b0a584020624",
+    "sha256": "96d82f1d20a62afce51df70e03ee37b5878da970e9e35f0a5f1b1072b619c5d1",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/OPUSDT/1m/OPUSDT-1m-2024-10.zip"
+  },
+  "um-OP-2024-11.zip": {
+    "bytes": 1772127,
+    "checksum_sha256": "a5bfbfe5ac56c235a8f55b5d2b6ff53d01ba7988c4d8d2c12585a74f0e1758b5",
+    "sha256": "a0b7ea6fadfe6c3e60da9488f5dd0d9fb81611c31ec0278443c81bc18db8ffe0",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/OPUSDT/1m/OPUSDT-1m-2024-11.zip"
+  },
+  "um-OP-2024-12.zip": {
+    "bytes": 1823670,
+    "checksum_sha256": "76fb37395fa9c06db1a74ffb4bfe77ed853eaff9afc2cdf86ffabe209917e9c9",
+    "sha256": "575c40e8d4deb9e2bc2a180b311c8711fd5a64d78f58a9782af4a345684f0eed",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/OPUSDT/1m/OPUSDT-1m-2024-12.zip"
+  },
+  "um-SUI-2024-10.zip": {
+    "bytes": 1887610,
+    "checksum_sha256": "95eadb6c81a49bd89339ca1713729b19f8b4837fd8a4910c97df3ab954c6b334",
+    "sha256": "e44fe180c7818f646e35ba0dc5f51be278deabdf35391aed2919bfac6dc46bb5",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/SUIUSDT/1m/SUIUSDT-1m-2024-10.zip"
+  },
+  "um-SUI-2024-11.zip": {
+    "bytes": 1856383,
+    "checksum_sha256": "49db23be24c6cde34c1e20780a220c431da690a0c425663b210694aaff14570c",
+    "sha256": "7089040bd38d28664e861977278ea4785ea3a4987e9e5bcebfc573fd6999be19",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/SUIUSDT/1m/SUIUSDT-1m-2024-11.zip"
+  },
+  "um-SUI-2024-12.zip": {
+    "bytes": 1917746,
+    "checksum_sha256": "5a4a1ec74dd67e39def475b9dc1663eeabd788c8152163e8b12c1986c3e91922",
+    "sha256": "a1a2f06264f8df68fcd93c3bb8599155cc12f38862484e8006b598fe43b5f917",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/SUIUSDT/1m/SUIUSDT-1m-2024-12.zip"
+  },
+  "um-XLM-2024-10.zip": {
+    "bytes": 1469354,
+    "checksum_sha256": "0e0aad2ec50b9827a2a475af3aeccbb96915cae9b50977cf5cdfd35020965811",
+    "sha256": "052ae984cdbbec3cd64a756bbad2319b936545a2c7e103d0182d6ffe9bc338d2",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/XLMUSDT/1m/XLMUSDT-1m-2024-10.zip"
+  },
+  "um-XLM-2024-11.zip": {
+    "bytes": 1677589,
+    "checksum_sha256": "a7e17eb3b74d0d77a0c86702fddaf0771312403869053920382283bc5ad4ed70",
+    "sha256": "b89e83ebd47a9b13371070b050f773e7b6808d5e25b86527a4def993457b790a",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/XLMUSDT/1m/XLMUSDT-1m-2024-11.zip"
+  },
+  "um-XLM-2024-12.zip": {
+    "bytes": 1781348,
+    "checksum_sha256": "83458cd478d38508adffb383c8272fd3ad040c2a14322e2616ca0da967bdb491",
+    "sha256": "47881a1736e6c2e8b7f1c156639e495eae1a7b147959aeeeaea094eca7c3f5c8",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/XLMUSDT/1m/XLMUSDT-1m-2024-12.zip"
+  }
+}

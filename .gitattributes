@@ -1,0 +1,6 @@
+# Preserve the bytes covered by SHA256SUMS on every operating system.
+* -text
+*.pdf binary
+*.png binary
+*.jpg binary
+

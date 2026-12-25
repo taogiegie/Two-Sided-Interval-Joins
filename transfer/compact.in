@@ -1,0 +1,36 @@
+
+// Two disjoint half warps each evaluate two common endpoints + seven pairs.
+// input.y = 2*f + edge, output restores f. Only executed at W=400.
+extern "C" __global__ void compact(const float *x,const float *y,const double2 *mx,const double2 *my,int N,int M,int K,int tau,int n,const int4 *in,unsigned long long *cnt,int4 *out){
+ int i=(blockIdx.x*blockDim.x+threadIdx.x)>>4;
+ if(i>=n)return;
+ int lane=threadIdx.x&15;
+ int4 p=in[i];int w=p.z,lag=p.w-w;
+ int a=max(w-K+1,max(0,-lag)),b=min(w,min(M-W-K+1,N-W-K+1-lag));
+ int L=a,U=b;
+ int r=0,t=0;
+ if(lane<2)t=lane?b:a+K-1;
+ else {
+  int j=lane/2,depth=31-__clz(j);
+  int off=((2*(j-(1<<depth))+1)*K)>>(depth+1);
+  r=b-off;t=r+(lane&1)*K;
+ }
+ if((lane<2||r>=a||(lane&1))&&t!=w){
+  int ix=p.y*N+t+lag,iy=(2*p.x+(p.y&1))*M+t;
+  if(!quick(x+ix,y+iy,mx[ix],my[iy],float(2.*(1.-tau/100.)+.006))){
+   if(lane<2)L=b+1;
+   else if(lane&1)U=r;
+   else L=r+1;
+  }
+ }
+ unsigned mask=65535u<<(threadIdx.x&16);
+ for(int k=8;k;k>>=1){
+  L=max(L,__shfl_xor_sync(mask,L,k));
+  U=min(U,__shfl_xor_sync(mask,U,k));
+ }
+ if(!lane && L<=U){
+  auto j=atomicAdd(cnt,1ULL);
+  out[j]=make_int4(p.x,p.y/2,p.z,p.w);
+ }
+}
+

@@ -1,0 +1,266 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,microtype}
+\usepackage[margin=1in,headheight=14pt]{geometry}
+\usepackage{xcolor,fancyhdr}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Numerical bounds for exact interval joins on multichannel time series}}
+\definecolor{ink}{HTML}{174E43}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small \textsc{Exact interval joins on multichannel time series}}
+\fancyhead[R]{\small Numerical bounds}
+\fancyfoot[C]{\thepage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+\newcommand{\nn}[1]{\left\lVert#1\right\rVert_2}
+\newcommand{\fp}[1]{\texttt{binary#1}}
+\newcommand{\hd}[1]{\textcolor{ink}{\textbf{#1.}}}
+\newcommand{\gam}[1]{\gamma_{#1}}
+\newcommand{\hs}[1]{\section{#1}}
+\newcommand{\fl}{\operatorname{fl}}
+\newcommand{\rs}[1]{\left\lfloor\sqrt{#1}\right\rfloor}
+\newcommand{\SSQ}{\operatorname{SSE}}
+\newcommand{\code}[1]{\texttt{#1}}
+\raggedbottom
+\begin{document}
+{\Large\bfseries Numerical bounds for exact interval joins\par}
+{\large Companion to \emph{Two-Sided Probing for Exact Interval Joins on Multichannel Time Series}\par}
+
+\hs{What a safe rejection must establish}
+The inputs are the stored finite \fp{64} edge samples after preprocessing.
+For a width-$W$ window let $P=I-\boldsymbol{1}\boldsymbol{1}^\top/W$,
+$E_x=\nn{Px}^2$, and $u_x=Px/\sqrt{E_x}$ when $E_x>0$.
+An edge passes precisely when
+\[
+ E_x>\epsilon,\qquad E_y>\epsilon,\qquad
+ \rho=\langle u_x,u_y\rangle\ge\tau,\qquad
+ \epsilon=10^{-12},\quad \tau\in\{9/10,19/20,99/100\}.
+\]
+The score uses the square of the weakest passing correlation. Sign is tested before squaring.
+The exact predicate compares rationals, including at equality.
+
+\hd{Two separate obligations}
+A candidate filter must retain a witness for every qualifying run. An inconclusive calculation can always keep an extra candidate. The verifier, in contrast, must establish both endpoints and the minimum score. It resolves uncertain decisions with integer arithmetic. This distinction also matters for comparisons with external search engines.
+
+\begin{center}
+\begin{tabular}{@{}p{.24\linewidth}p{.28\linewidth}p{.41\linewidth}@{}}
+\toprule
+Stage & Numerical domain & Decision rule\\
+\midrule
+Full-grid tests and sieve & $2\le W\le800$, input magnitude at most $10^{12}$ & Reject by an energy upper bound or a prefix distance above a padded limit. Bypass ill-conditioned normalizations.\\[4pt]
+Strided packet encoding & $W=400$, $\tau=19/20$ & Round feature bounds up and angular bounds down. Bypass low energies and exceptional signatures.\\[4pt]
+Sliding verifier & Blocks of at most 256 starts, $W\le800$ & Bound the centered products, then evaluate undecided windows and score contenders exactly.\\[4pt]
+External vector search & $W=400$, $\tau=19/20$ & An independent reference checks the output. A sufficient arithmetic condition for the retrieval margin is given in Section~\ref{sec:ext}.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\hd{Arithmetic model}
+Let $u=2^{-53}$ and $v=2^{-24}$ denote unit roundoffs in \fp{64} and \fp{32}. Use round to nearest, gradual underflow, no overflow, and correctly rounded division and square root. A fused multiply-add rounds once. For $ju<1$ write $\gam j=ju/(1-ju)$. Expanding a sum into its signed input terms, each term on a path of at most $j$ roundings has a multiplier differing from 1 by at most $\gam j$. This follows by bounding the product of factors $1+\eta$, $|\eta|\le u$, between $(1-u)^j$ and $(1+u)^j$. Absolute errors therefore scale with the sum of the \emph{absolute} terms, including those that cancel. We use the analogous bound with $v$ for \fp{32}.
+
+The proofs concern arithmetic pruning. A complete execution also requires a feasible cover, legally indexed windows and complete processing of all output tiles. Candidate counters must be checked before a tile is consumed. A capacity overrun requires a smaller tile or an error.
+
+\hd{Independent arithmetic check}
+Run \code{python check\_bounds.py} with the standard library. The script evaluates the numerical inequalities for every integer width from 2 through 800, checks the three thresholds, and verifies the first-quadrant lookup table using exact rational arithmetic. These checks concern the constants in this note. Measured output comparisons exercise the actual retrieval and verification paths.
+
+\newpage
+\hs{Full-grid distance and the two-sided sieve}
+\hd{Distinct coordinates}
+Visit $k_i=si\bmod W$ with $s=37$ if $\gcd(37,W)=1$ and $s=1$ otherwise.
+If $k_i=k_j$, coprimality gives $W\mid i-j$. Hence the $W$ coordinates visited for $0\le i<W$ are distinct. This is essential for bounding a partial sum by a full squared distance. In particular, the stride is 1 at $W=148,296,592$ and 37 at $W=128,256,400,800$.
+
+\hd{Binary64 statistics}
+A row origin may first be subtracted exactly when all row values have the same sign and their magnitudes differ by at most a factor of two. In this case the difference is representable on the finer of the two binary grids. Use the resulting samples $x_i$ below. Put
+\[
+ d_i=x_i-x_0,\quad V=\sum d_i^2,\quad S=\sum d_i,\quad
+ \mu=x_0+S/W,\quad E=V-S^2/W.
+\]
+Since $d_0=0$, $S^2\le (W-1)V$ by Cauchy--Schwarz. Thus $E\le V\le WE$. The kernel rejects $\widehat V<0.99\epsilon$. A passing window has $V>\epsilon$, and the relative evaluation error in $V$ is at most $\gam{W+3}$ apart from negligible underflow. It cannot satisfy this rejection test.
+
+Write $R=\sqrt E$ for a passing window. The two summations give
+$|\widehat V-V|\le\gam{W+3}V$ and
+$|\widehat S-S|\le\gam{W+1}\sqrt{WV}$.
+Inserting these into $\widehat E$ and using $|S|\le\sqrt{WV}$ gives
+\[
+ |\widehat E-E|\le 4\gam{W+8}V,\qquad
+ |\widehat E-E|/E < 2.88\cdot 10^{-10}.
+\]
+Indeed the square and division contribute at most
+$[(1+\gam{W+1})^2(1+\gam2)-1]V$ including the error in $S$.
+The last subtraction costs at most $u$ times the sum of the two magnitudes.
+Here $R>10^{-6}$ makes an absolute \fp{64} underflow allowance of $10^{-280}$ immaterial.
+
+\hd{Converting to binary32}
+Write $\widehat r$ for the computed reciprocal square root of $\widehat E$. The filter uses distance only if $\widehat E>10^{-13}$ and $|\fl(\widehat\mu\,\widehat r)|\le128$ on each side. The energy bound gives $|\widehat r R-1|<2\cdot10^{-10}$. Since $\sqrt{V/W}\le R$, the mean error before the last addition is at most $\gam{W+3}R$. The final rounding contributes at most $u|\widehat\mu|/(1-u)$. Thus $|\widehat\mu-\mu|/R<2\cdot10^{-13}$, $|\widehat\mu|/R<129$ and $|x_i|/R<130$.
+
+Converting the sample and mean costs at most $259v$ in units of $R$. For the centered result of magnitude at most $1+259v+2\cdot10^{-13}$, rounding the subtraction, reciprocal conversion and product costs less than another $5v$. Including the \fp{64} errors, each normalized value has absolute error at most $264v+10^{-9}$. The final difference has error at most
+\[
+ \delta_0=2(264v+10^{-9})+2.1v<33\cdot10^{-6}=\delta .
+\]
+This budget also covers subnormal conversions since the inverse norm is below $1.01\cdot10^6$ for a passing window.
+
+\hd{Early exit}
+Put $\Delta=2(1-\tau)$. Every exact hit has $\nn{u_x-u_y}^2\le\Delta$.
+For any prefix the triangle inequality bounds the computed difference vector norm by $\sqrt{\Delta}+\sqrt W\delta$. Rounding the squares and their nonnegative sum gives
+\[
+ \widehat D\le (1+v)^{W+1}
+ \big[(\sqrt{\Delta}+\sqrt W\delta)^2+2W\cdot10^{-35}\big].
+\]
+The additive term covers underflow in squares and sums. The excess over $\Delta$ increases with $W$ and $\Delta$. At $W=800,\Delta=0.2$ it is below $0.000846$. The chosen limit $\Delta+0.006$ leaves more than $0.005$ slack even after conversion to \fp{32}. Tests every eight coordinates and at completion use this same limit.
+
+\newpage
+\hs{Packet angles from integer proxies}
+This section and the next describe the $W=400$ implementation at $\tau=19/20$. The full-grid path handles the other widths in the sweep. The following constants apply to the packet arithmetic independently of packet selection or its cost estimator.
+
+\hd{Quantization}
+Within a source window or a query packet, subtract the first sample and multiply by a common power of two chosen so that the peak computed magnitude is below $B=2^{19}$. Let $a$ be any resulting window under exact shifting and scaling, and $z$ its rounded integer proxy. The shift is common to all positions in a packet. If the peak is zero or the differences overflow, the packet code bypasses pruning. Otherwise each sample has rounding error at most $1/2+2Bu<1$ in scaled units, including the rounded subtraction. The result obeys $|z_i|\le B$.
+
+Define the integer energy and covariance by
+\[
+ F_z=W\sum_i z_i^2-\Big(\sum_i z_i\Big)^2=W\nn{Pz}^2,\qquad
+ C_{zw}=W\sum_i z_iw_i-\Big(\sum_i z_i\Big)\Big(\sum_i w_i\Big).
+\]
+The projector $P$ contracts distances. For nonzero vectors $b,c$, adding and subtracting $b/\nn c$ and applying the reverse triangle inequality gives
+$\nn{b/\nn b-c/\nn c}\le2\nn{b-c}/\nn c$.
+Hence for $L=4096$ and $F_z\ge (2WL)^2=10\,737\,418\,240\,000$,
+\[
+ \nn{\frac{Pa}{\nn{Pa}}-\frac{Pz}{\nn{Pz}}}
+ \le \frac{2\sqrt W}{\sqrt{F_z/W}}\le 1/L .
+\]
+The same energy condition implies $Pa\ne0$. Two unit-vector perturbations change an inner product by at most $2/L$ by telescoping. With $Q=2^{20}$ the integer threshold is
+\[
+ T=\lfloor Q\tau\rfloor-2Q/L=995\,635,\qquad \theta=T/Q.
+\]
+Thus $512=2Q/L$ reserves both rounding errors. Below the energy floor the corresponding comparison remains possible.
+
+\hd{A lower bound for the packet angle}
+Rotate the query windows to align their shared samples. Let $c$ be the sum of the first and last aligned proxies, followed by centering and normalization when used as a direction. In $C_{cz}$ and $F_c$ use the unnormalized integer sum. For each aligned offset with $C_{cz}>0$ and sufficient energy, form
+\[
+ g_z=\left\lfloor
+ \frac{Q\lfloor C_{cz}/(\rs{F_c}+1)\rfloor}{\rs{F_z}+1}
+ \right\rfloor,\qquad g=\min_z g_z.
+\]
+Both denominator factors exceed the true roots. Consequently $g/Q$ is a lower bound on the cosine of every query proxy with its packet direction. Set $g=0$ if either energy is insufficient or a covariance is nonpositive. This disables angular rejection.
+
+An aligned source passing at some offset must have cosine with the packet direction at least $\theta(g/Q)-\sqrt{1-\theta^2}\sqrt{1-(g/Q)^2}$ by the triangle inequality for angles on a unit sphere. An integer lower numerator for this bound with denominator $Q^2$ is
+\[
+ b=Tg-(\rs{Q^2-T^2}+1)(\rs{Q^2-g^2}+1).
+\]
+A nonpositive $b$ leaves the whole packet eligible. A positive $b$ is compared with a rotation-invariant upper bound in the next section.
+
+\hd{Offset refinement}
+For a surviving individual pair with sufficient proxy energy, let $r_z=\rs{F_z}$ and $r_w=\rs{F_w}$. A true hit has $C_{zw}>0$ and necessarily
+\[
+ Q(\lfloor C_{zw}/r_z\rfloor+1)\ \ge\ T r_w .
+\]
+This uses an upper bound on $C_{zw}/\sqrt{F_z}$ and a lower bound on $\sqrt{F_w}$. It can therefore reject an offset independently of the packet code.
+
+\newpage
+\hs{Outward spectral bounds and integer accumulation}
+\hd{The feature being bounded}
+For an integer signal $m$ with $|m_i|\le 2B$, let $U_j,V_j$ be its unnormalized cosine and sine sums at frequency $j$. Centering leaves them unchanged for $1\le j\le72$. Orthogonality at $W=400$ gives the norm of the projected, centered unit vector as
+\[
+ f_j=\sqrt{2(U_j^2+V_j^2)/F_m},\qquad
+ f_{\rm res}=\sqrt{1-\sum_{j=1}^{72} f_j^2}.
+\]
+Each norm is invariant to circular rotation, including the norm on the residual subspace. The sum of pairwise products of these 73 norms bounds a rotated inner product from above by Cauchy--Schwarz on each subspace.
+
+\hd{Trigonometric table}
+Let $H=2^{23}$. The stored coefficients differ from $H\cos(2\pi ij/W)$ or its quarter-period shift by less than one. The generator brackets $\pi$ using the alternating series for $16\arctan(1/5)-4\arctan(1/239)$ with 16 and 17 terms, then uses $3.141592653589793$ as a lower approximation within $10^{-15}$. For the 101 first-quadrant entries it bounds the degree-26 cosine remainder by $a^{28}/28!$ and the argument error by $10^{-15}$. A rational check verifies that the scaled sum of these bounds plus the distance to the rounded code is below one for each entry. Reflection supplies the other quadrants.
+
+Denote the integer table dot product for a cosine by $D$. Its absolute error relative to $HU_j$ is at most $J=2BW$ by summing the coefficient errors. Every intermediate integer dot sum has magnitude at most $2BWH<2^{52}$, so ordinary full-precision \fp{64} products and sums give the integer result. Set
+\[
+ U^-=\left\lfloor\frac{\max(0,|D|-J)}H\right\rfloor,\qquad
+ U^+=\left\lceil\frac{|D|+J}H\right\rceil .
+\]
+Use the same bounds for $|V_j|$. Let $r=\rs{F_m}$, $S=4Q$, and $p^\pm=\rs{2((U^\pm)^2+(V^\pm)^2)}$. The generator evaluates
+\[
+ l_j=\left\lfloor\frac{S p^-}{r+1}\right\rfloor,\qquad
+ h_j=\min\!\left(S,\left\lfloor\frac{S(p^++1)}r\right\rfloor+1\right).
+\]
+Thus $l_j/S\le f_j\le h_j/S$. For the residual use
+$h_{\rm res}=\min(S,\rs{S^2-\sum_j l_j^2}+1)$.
+The lower codes in this subtraction ensure an upper residual.
+
+\hd{Encoding and accumulation}
+With $\kappa=2048$, set $a_j=\lceil h_j/(S/\kappa)\rceil$. This yields integers in $[0,\kappa]$ and $a_j/\kappa\ge f_j$. A valid match requires
+\[
+ \sum_{j=1}^{73}a_j^{(x)}a_j^{(q)}
+ \ \ge\ \lambda=\left\lceil \kappa^2\max(0,b)/Q^2\right\rceil.
+\]
+The division is a power-of-two rescaling. The ceiling is safe because the left side is integral.
+
+Rows of insufficient energy or with $\sum a_j^2>2\kappa^2$ have their 73 codes replaced by zeros. A flag of $\kappa$ on those sources and all queries passes any exceptional source because $\lambda\le\kappa^2$. Exceptional queries have $\lambda=0$. Six zeros complete the 80 coordinates. For two regular rows the flag contributes zero and Cauchy--Schwarz bounds the dot product by $2\kappa^2=2^{23}$. Every code fits exactly in binary16, and all nonnegative integer products and partial sums fit exactly in binary32. This argument requires full products and binary32 accumulation preserving representable integers. Signed integer accumulation gives the same comparison directly.
+
+For range checks, $|m_i|\le2^{20}$ gives $2W^2(2^{20})^2<2^{59}$ for the two terms of an energy or covariance together. The code divides the covariance by its first root before multiplying by $Q$. Even the coarse upper bound $2^{59}Q/(2WL)$ is below $2^{58}$, within signed 64-bit range.
+
+\newpage
+\hs{The sliding verifier and exact fallback}
+\hd{Bounding the five moving sums}
+Every block has at most 256 starts. Each input is shifted by its own first sample in the block and scaled by a power of two so the largest computed magnitude is below one. Let $X,Y$ denote the corresponding exactly shifted and scaled samples. Their magnitudes are below $1+2u$. The verifier maintains $S_X,S_Y,S_{XX},S_{YY},S_{XY}$, where $S_X=\sum X_i$ and $S_{XY}=\sum X_iY_i$. The first window sums $W$ terms. Each later start adds a difference of one incoming and one outgoing term. After at most 255 updates, the sum of the magnitudes of the expanded terms is at most $(W+510)(1+2u)^2$.
+
+Each term encounters at most $W$ initial additions, 255 update additions, and fewer than twelve extra roundings for shifting, forming products and differencing. Applying the signed-term bound from Section~1 to the scaled values gives a common absolute error allowance for the five sums,
+\[
+ a=2(W+510)\gam{W+267}.
+\]
+The factor two covers the magnitude bound above and subnormal errors. If a shift is identically zero or the scaling exponent is below $-64$, the entire block is too flat to pass the energy test because $W(2^{-64})^2<\epsilon$. Otherwise any \fp{64} underflow in a shifted sample is amplified by at most $2^{64}$ before summation. Nonfinite intermediates require an undecided interval.
+
+\hd{Bounding centered sums}
+For $C=S_{XY}-S_X S_Y/W$, perturbing the five sums by at most $a$ changes $C$ by at most $a+2(1+2u)a+a^2/W$. The multiply, division and subtraction for centering add at most $\gam3$ times the sum of absolute operands. Absorbing the factors $1+2u$ into one extra rounding allowance gives the common bound for $C$ and both centered sums of squares
+\[
+ B_W=3a+\frac{a^2}{W}+\gam4\left(\frac{(W+a)^2}{W}+W+a\right).
+\]
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Implementation & Largest $W$ & Upper bound on $B_W$ & Applied pad $G$\\
+\midrule
+Original fixed-width verifier & 400 & $4.1\cdot10^{-10}$ & $2\cdot10^{-9}$\\
+Shared width-sweep verifier & 800 & $9.4\cdot10^{-10}$ & $6\cdot10^{-9}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The two pads cover different width budgets. The second is used throughout the width sweep, including at width 400. Both are absolute errors in the scaled centered sums.
+
+\hd{From sums to predicates}
+For scale $2^{-p}$ on one side, the exact energy cutoff in scaled units is $2^{-2p}\epsilon$. The code tests the stricter cutoff $2^{-2\min(0,p)}\epsilon$, inflated by $1+10^{-10}$, before accepting a lower energy certificate. Inconclusive bounds pass to the integer test. If $\widehat C<-G$ the sign alone rules out a positive match. Otherwise, once both lower energy certificates pass, upper and lower correlation bounds for a positive numerator use
+\[
+ U=\frac{\widehat C+G}{\sqrt{(\widehat E_x-G)(\widehat E_y-G)}}+10^{-12},\qquad
+ L=\frac{\widehat C-G}{\sqrt{(\widehat E_x+G)(\widehat E_y+G)}}-10^{-12}.
+\]
+Use the lower expression only if $\widehat C>G$. If the numerator may be nonpositive, leave the lower end undecided. The upper result is capped at 1. Each positive ratio involves fewer than ten roundings on normal intermediate values. A relative error below $10^{-14}$ changes an endpoint near $[0,1]$ by less than the $10^{-12}$ pad. An upper ratio substantially above 1 remains above 1 before capping. Comparisons to $\tau$ include an additional $10^{-12}$ tolerance to account for its conversion. Any unresolved case goes to the exact predicate.
+
+\newpage
+\hs{Integer predicates and tied scores}
+Every finite \fp{64} sample is a dyadic rational. For each stream choose a positive power of two $s_x$ making $z_i=s_x x_i$ an integer. An optional integer origin cancels in the centered quantities. With $F,C$ as in Section~3, and $\tau=p/q$ in lowest terms, the test is
+\[
+ 10^{12}F_z>W s_x^2,\quad 10^{12}F_w>W s_y^2,\quad
+ C_{zw}>0,\quad q^2 C_{zw}^2\ge p^2 F_z F_w .
+\]
+These comparisons use arbitrary-precision integers. Among the passing windows, a lower correlation bound larger than the smallest upper bound eliminates a window from contention for the minimum. The remaining scores $C_{zw}^2/(F_zF_w)$ can be compared by exact cross multiplication.
+
+\hd{Resolving near-identical windows}
+For centered population variances $A,B$ of $x,y$ and variance $D$ of $d=y-x$ with $J=\operatorname{cov}(x,d)$, the determinant identity gives
+\[
+ 1-\rho^2=(AD-J^2)/(AB).
+\]
+The optional tie filter rescales the two inputs by $2^{-e_x}$ and the residual by $2^{-e_d}$, using the common input peak and the residual peak. The scaled ratio is multiplied by $2^{2(e_d-e_x)}$ to recover the original gap. If $d=0$, every passing score on this edge is one. Outside the filter's exponent guards the interval is $[0,1]$.
+
+The scaled samples rounded to a $2^{-20}$ grid incur error below $\eta=2^{-20}$ each including residual subtraction. By expanding the two terms of a population covariance, each covariance or variance changes by at most $4\eta+2\eta^2$ up to binary64 rounding, below $2^{-17}$. The integer numerators fit in signed 64 bits since $2W^2 2^{40}<2^{61}$. Using radius $2^{-17}$ around the four quantities, the code bounds $AD-J^2$ by endpoint products, adds $10^{-13}$ for arithmetic in its numerator and expands the quotient by relative $10^{-12}$. The numerator operations have operands below 2 and fewer than 12 roundings. Both denominator factors must exceed twice the radius before this shortcut is used. Candidates for the largest gap remain eligible whenever their upper bound reaches the largest lower bound. Persistent ties trigger exact comparisons or an integer scan of the entire diagonal.
+
+\hs{External vector retrieval}\label{sec:ext}
+With $\tau=0.95$ the retrieval cutoff is the binary32 representation of $0.9499$. The adapter centers and normalizes in binary64 and supplies binary32 vectors. A sufficient condition for the margin can be stated independently of the backend. Suppose each supplied vector $\widehat u_x$ lies within $\alpha=10^{-7}$ of its exact unit-vector target, so $\nn{\widehat u_x-u_x}\le\alpha$. For ordinary binary32 products and addition with at most $W+1$ roundings on any term, Cauchy--Schwarz gives
+\[
+ |\widehat \rho-\rho|
+ \le 2\alpha+\alpha^2+\frac{(W+1)v}{1-(W+1)v}(1+\alpha)^2
+ <2.42\cdot10^{-5}\qquad(W=400).
+\]
+Even $2W$ roundings give less than $4.8\cdot10^{-5}$. Both budgets fit the cutoff slack after rounding the cutoff. These are sufficient conditions on normalization and arithmetic. The measured cuVS result is assessed separately by comparison with exact answers.
+
+To avoid a fixed neighbor cap, the adapter repeats saturated rows at 64, 256 and 1,024 neighbors, then evaluates the remaining rows densely. This handles truncation for an exhaustive search returning top scores. The reported checks on 157 pairs at the default width and threshold, and the 1,297-vector test with 1,167 ties, exercise the backend directly. The external engine supplies candidates only. All returned intervals and scores are computed by the common verifier.
+
+\end{document}
+

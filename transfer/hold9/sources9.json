@@ -1,0 +1,130 @@
+{
+  "spot-APT.zip": {
+    "bytes": 1279078,
+    "domain": "hold",
+    "sha256": "cede03c7481878543609cf17ea8c02be706a6ab31905a647921a76106adb2fe3",
+    "urls": [
+      "https://data.binance.vision/data/spot/monthly/klines/APTUSDT/1m/APTUSDT-1m-2024-07.zip"
+    ]
+  },
+  "spot-ATOM.zip": {
+    "bytes": 1556370,
+    "domain": "hold",
+    "sha256": "8e8b772541ac6121b644227d5ee0deed83001432d53ea378fd177df2a2849387",
+    "urls": [
+      "https://data.binance.vision/data/spot/monthly/klines/ATOMUSDT/1m/ATOMUSDT-1m-2024-07.zip"
+    ]
+  },
+  "spot-AVAX.zip": {
+    "bytes": 1568179,
+    "domain": "hold",
+    "sha256": "fc677c357cfbe6b4b7f72f58d8415aba24535aea8e7e851b3c5dfefd92c10a27",
+    "urls": [
+      "https://data.binance.vision/data/spot/monthly/klines/AVAXUSDT/1m/AVAXUSDT-1m-2024-07.zip"
+    ]
+  },
+  "spot-BCH.zip": {
+    "bytes": 1509321,
+    "domain": "hold",
+    "sha256": "61a39d8d5b8a1816afeab20254feca436023fb719d79cd641bf20056c6c688ef",
+    "urls": [
+      "https://data.binance.vision/data/spot/monthly/klines/BCHUSDT/1m/BCHUSDT-1m-2024-07.zip"
+    ]
+  },
+  "spot-DOT.zip": {
+    "bytes": 1642493,
+    "domain": "hold",
+    "sha256": "2b25709e87cde9e80a5676e85f85dd40b5bb112447efc735667de22b68f16b98",
+    "urls": [
+      "https://data.binance.vision/data/spot/monthly/klines/DOTUSDT/1m/DOTUSDT-1m-2024-07.zip"
+    ]
+  },
+  "spot-LINK.zip": {
+    "bytes": 1623724,
+    "domain": "hold",
+    "sha256": "951b3db2aa3ec37e50fa28c20a0fcd4a7b0593fbdbeaebafce0611e877f92f79",
+    "urls": [
+      "https://data.binance.vision/data/spot/monthly/klines/LINKUSDT/1m/LINKUSDT-1m-2024-07.zip"
+    ]
+  },
+  "spot-NEAR.zip": {
+    "bytes": 1603101,
+    "domain": "hold",
+    "sha256": "7903a4d13388e1ecdc71b4e863138f96b9528341573ea7d23da8ceabeb7f637d",
+    "urls": [
+      "https://data.binance.vision/data/spot/monthly/klines/NEARUSDT/1m/NEARUSDT-1m-2024-07.zip"
+    ]
+  },
+  "spot-UNI.zip": {
+    "bytes": 1612623,
+    "domain": "hold",
+    "sha256": "5e0687f87a7d9709289d4d29c286e88db5957e6fe3d0a8bd583cfc53b0e116ea",
+    "urls": [
+      "https://data.binance.vision/data/spot/monthly/klines/UNIUSDT/1m/UNIUSDT-1m-2024-07.zip"
+    ]
+  },
+  "um-APT.zip": {
+    "bytes": 1538448,
+    "domain": "hold",
+    "sha256": "8e26bd4920ed102175ecf453c2669076fe270c08a4c67e71bde10ae388ac77f2",
+    "urls": [
+      "https://data.binance.vision/data/futures/um/monthly/klines/APTUSDT/1m/APTUSDT-1m-2024-07.zip"
+    ]
+  },
+  "um-ATOM.zip": {
+    "bytes": 1559752,
+    "domain": "hold",
+    "sha256": "6146d76387eee3043ad9344f638f101f1578a8e59000ea69b27931c0cb25a9f2",
+    "urls": [
+      "https://data.binance.vision/data/futures/um/monthly/klines/ATOMUSDT/1m/ATOMUSDT-1m-2024-07.zip"
+    ]
+  },
+  "um-AVAX.zip": {
+    "bytes": 1527879,
+    "domain": "hold",
+    "sha256": "fb9f3ace6b96ffe0b1848989ed4aa76f231e580f1b66aee2356387f4aa873ba5",
+    "urls": [
+      "https://data.binance.vision/data/futures/um/monthly/klines/AVAXUSDT/1m/AVAXUSDT-1m-2024-07.zip"
+    ]
+  },
+  "um-BCH.zip": {
+    "bytes": 1712769,
+    "domain": "hold",
+    "sha256": "d5665622b94c9d5c03bcdde57aed8258d8d3a676fc3e1c48e6e18f0d4f5186e8",
+    "urls": [
+      "https://data.binance.vision/data/futures/um/monthly/klines/BCHUSDT/1m/BCHUSDT-1m-2024-07.zip"
+    ]
+  },
+  "um-DOT.zip": {
+    "bytes": 1514188,
+    "domain": "hold",
+    "sha256": "bbe984cf8e7f10ec43bfdd29e37366209241eb0a2b795c60f7ef94280923e0d5",
+    "urls": [
+      "https://data.binance.vision/data/futures/um/monthly/klines/DOTUSDT/1m/DOTUSDT-1m-2024-07.zip"
+    ]
+  },
+  "um-LINK.zip": {
+    "bytes": 1681949,
+    "domain": "hold",
+    "sha256": "7add8c2235fedaaef289ec0a6b08286c1aef1723f2b7949453e6169ec4b7ccdf",
+    "urls": [
+      "https://data.binance.vision/data/futures/um/monthly/klines/LINKUSDT/1m/LINKUSDT-1m-2024-07.zip"
+    ]
+  },
+  "um-NEAR.zip": {
+    "bytes": 1453825,
+    "domain": "hold",
+    "sha256": "dc31160f8bc8e6057ea60f5c4d943b48ec164f10e40ea3397d9a6a36bc7877af",
+    "urls": [
+      "https://data.binance.vision/data/futures/um/monthly/klines/NEARUSDT/1m/NEARUSDT-1m-2024-07.zip"
+    ]
+  },
+  "um-UNI.zip": {
+    "bytes": 1402678,
+    "domain": "hold",
+    "sha256": "64142d5daaecebd2639b0d91c4800521c4edbccfbfbedba879db4176ff8a0aad",
+    "urls": [
+      "https://data.binance.vision/data/futures/um/monthly/klines/UNIUSDT/1m/UNIUSDT-1m-2024-07.zip"
+    ]
+  }
+}

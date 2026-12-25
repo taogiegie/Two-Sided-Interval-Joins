@@ -1,0 +1,5 @@
+numpy==2.1.3
+numba==0.61.2
+llvmlite==0.44.0
+cupy-cuda12x==14.3.0
+cuvs-cu12==26.4.0

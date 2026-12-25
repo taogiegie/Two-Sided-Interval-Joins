@@ -1,0 +1,4 @@
+set -e
+sed 's/make_int4(q,f,w,w+lag)/make_int4(q,2*f+h,w,w+lag)/' filter10.cu >split.cu
+cat compact.in >>split.cu
+nvcc -arch=sm_89 -O3 -DW=400 --ftz=false --prec-div=true --prec-sqrt=true -lineinfo -cubin split.cu -o split.cubin

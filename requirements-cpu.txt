@@ -1,0 +1,5 @@
+# Lightweight CPU checks. Tested with Python 3.13.5.
+numpy==2.1.3
+scipy==1.15.3
+numba==0.61.0
+
