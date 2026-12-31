@@ -1,0 +1,18 @@
+{
+  "build_pool": 23,
+  "cache": {
+    "count": 24656,
+    "nbytes": 27239822352,
+    "prepare": 8.492485538125038
+  },
+  "setup": {
+    "load": 3.7289640959352255,
+    "boot": 1.9298495994880795,
+    "transfer": 4.110085912980139,
+    "device": 27140203520,
+    "to_ready": 9.768899608403444
+  },
+  "device_samples": 1424,
+  "device_peak_MiB": 27901,
+  "device_log_sha256": "24084b6436b2aa344f7adec7c397a80a1cbdedd7a04ee8cc6dd3e8d22e86ca8b"
+}

@@ -1,0 +1,4 @@
+lag_samples,phase_ms,span_samples,min_rho,logged_shift_samples
+200,4,31767,0.950965804250,500
+201,4,31769,0.953413950509,500
+202,4,4510,0.950038401196,500

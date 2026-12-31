@@ -1,0 +1,35 @@
+{
+  "axes": [
+    "missing",
+    "correct",
+    "only_wrong",
+    "mixed"
+  ],
+  "direct_rows_split_columns": [
+    [
+      498005,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      9101590,
+      0,
+      0
+    ],
+    [
+      1258,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      4967,
+      0,
+      0
+    ]
+  ],
+  "nanswers": 60564
+}

@@ -20,7 +20,9 @@ for line in (base/"SHA256SUMS").read_text().splitlines():
     h,path=line.split("  ",1)
     assert sha256((base/path).read_bytes()).hexdigest()==h,path
 print("Archive checksums verified.",flush=True)
-for rel in ["bounds/check_bounds.py","stride/check_bounds.py","stride/verify.py","cpu/verify.py","figures/check_results.py"]:
+for rel in ["bounds/check_bounds.py","stride/check_bounds.py","stride/verify.py","cpu/verify.py","figures/check_results.py",
+            "evidence/verify.py","correctness/verify.py","channels/verify_evidence.py",
+            "transfer/evidence/verify.py"]:
     f=base/rel
     subprocess.run([sys.executable,"-B",f.name],cwd=f.parent,check=True)
 old=rows("figures/tables/boundary.csv")

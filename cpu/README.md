@@ -9,7 +9,7 @@ Run `python -B verify.py` here with assertions enabled. The standard-library che
 | 240 full recordings | full240.csv | F/ext/runs.csv, n=240, timed cut1, cut16 and faiss | 9 |
 | 240 full recordings | ../tables/cpu-full.csv | G/general/audio.csv, full dimension | 3 |
 
-The three local CSVs retain the original columns for repetitions 1–3. The fourth file has no answer digest column. A fresh run checks its outputs against the full240 reference digest. There are 66, 920 and 986 intervals respectively. Use the E campaign for the two smaller workloads. Later full-length trials include overlapping sizes with different timings.
+The three local CSVs retain the original columns for repetitions 1–3. The fourth file has no answer digest column. The [recovered output digests](../evidence/cpu-output-digests.csv) include the three 400-dimensional trials. The [screen counts](../evidence/faiss-screen.csv) preserve both coarse and refined hit counts by edge and chunk. A fresh run checks its outputs against the full240 reference digest. There are 66, 920 and 986 intervals respectively. Use the E campaign for the two smaller workloads. Later full-length trials include overlapping sizes with different timings.
 
 ## External method replay
 

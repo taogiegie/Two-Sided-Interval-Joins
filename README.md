@@ -4,7 +4,7 @@ Reproducibility materials for **Two-Sided Probing for Exact Interval Joins on Mu
 
 The join finds maximal intervals where a fixed set of channels stays correlated at the same lag across consecutive windows. **Strip** probes both sides of a candidate to rule out ranges of possible starts. **Packet** groups work for a resident, reusable layout. Both paths verify surviving candidates and return interval boundaries and exact rational scores.
 
-[Check the reported results](#1-check-the-reported-results) · [Run a small example](#2-run-a-small-example) · [Rebuild experiments](#3-rebuild-experiments) · [Numerical checks](bounds/check_bounds.py)
+[Check the reported results](#1-check-the-reported-results) · [Run a small example](#2-run-a-small-example) · [Rebuild experiments](#3-rebuild-experiments) · [Numerical companion](bounds/numerical_bounds.pdf) · [Evidence index](evidence/README.md)
 
 ## 1. Check the reported results
 
@@ -25,9 +25,29 @@ The script checks the file manifest, evaluates numerical inequalities, validates
 | Same-device comparison | 2.23× geometric mean over cuVS Flat including construction across six sizes | [Build-inclusive trials](trials/cold/) |
 | Applying the sieve to an external engine | Q4 service time improves by 2.92× for cuVS Flat + Sieve | [Service trials](trials/fresh/) |
 | Numerical regression | All three screens retain 1,893 positives in 3,297 cases, including 840 exact ties | [Recorded tests](stride/recorded/) |
-| Clock recovery | 9,605,820 source positions, 6,225 wrong assignments before alignment and zero after | [Coverage and errors](tables/clock.csv) |
+| Clock recovery | 9,605,820 source positions, 6,225 positions with at least one incorrect match before splitting and zero after | [Coverage and errors](tables/clock.csv) |
 
 The measured times are archived observations. Fresh timings depend on hardware and software. The scripts compare outputs with the reference answers independently of elapsed time.
+
+### Evidence and independent checks
+
+The offline command also replays the finite enumerations, recomputes the
+candidate and interval digests, and checks the detailed timing records.
+The links below distinguish the original GPU measurements from CPU
+reconstructions. No performance measurement runs during verification.
+
+| Evidence | Scope | Optional replay from the repository root |
+|---|---|---|
+| [Numerical derivation](bounds/README.md) | Seven sections including the sliding verifier (§5) and external retrieval (§7) | `python -B bounds/check_bounds.py` |
+| [All-channel CPU comparison](channels/README.md) | 100 conditions, 115 candidate lags, 189,032 answers and 800 GPU trial rows | `python -B channels/verify_evidence.py --edf channels/edf --answers` |
+| [Integer oracle and enumerations](correctness/README.md) | 188 cases × four configurations, 240 complete recordings and 986 scored intervals | See the separate small-case and full-record commands in the guide |
+| [Screen decisions](evidence/README.md) | 3,297 cases plus 157 paired inputs per external adapter | `python -B evidence/boundary.py` for the CPU labels or add `--gpu` |
+| [Transfer trials](transfer/evidence/README.md) | 311 settings, nine Q4 plans, 82,400 additional windows and 6,180 threshold equalities | `python -B transfer/evidence/verify.py --cpu` |
+| [Timing components and output digests](evidence/README.md) | 320 resident batch records, 49,312 signature builds, 36 CPU outputs and clock transitions | `python -B evidence/verify.py` |
+
+The optional raw-input checks require the packages and datasets in their
+respective guides. [Checksums](SHA256SUMS) cover the files as distributed.
+Use a separate working copy for commands that generate new data.
 
 ## 2. Run a small example
 
@@ -75,6 +95,8 @@ Obtain the [PhysioNet motor data](https://physionet.org/content/eegmmidb/1.0.0/)
 python -B prepare.py edf inputs.npz --subjects 4
 python -B run.py inputs.npz output --backend cupy --reps 4
 ```
+
+For the independent CPU comparison over every channel count, follow the [channel replay guide](channels/README.md). It uses the same eight inputs and can run without CUDA.
 
 The original 100-condition benchmark took about 74 seconds on an RTX 6000D, excluding acquisition. See [the trial table](trials/channels.csv) and [aggregates](trials/channels-aggregate.csv).
 

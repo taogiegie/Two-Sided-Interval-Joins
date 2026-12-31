@@ -1,0 +1,10 @@
+{
+  "side": "source",
+  "n": 24656,
+  "seconds": 28.561351554468274,
+  "nbytes": 12465832064,
+  "identical": 24656,
+  "baseline_sha": "49b5bb32b4051c9d250d60b8a1a71b57df9cf88713a7e722253dc806110563bb",
+  "rebuilt_sha": "49b5bb32b4051c9d250d60b8a1a71b57df9cf88713a7e722253dc806110563bb",
+  "input_log_sha256": "d0ee38720c1f3bb0a2193bbeb976999db793ffd4c5f07216921f2ee6f1dfe0a1"
+}

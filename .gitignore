@@ -45,6 +45,9 @@ __pycache__/
 # Keep manuscript files and rendered plots outside the experiment repository.
 *.pdf
 *.tex
+# Only the standalone numerical appendix belongs in the artifact.
+!bounds/numerical_bounds.pdf
+!bounds/numerical_bounds.tex
 *.bib
 *.docx
 *.aux
