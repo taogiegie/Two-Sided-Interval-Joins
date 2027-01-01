@@ -68,6 +68,8 @@ The [GPU quick start](engine/README.md#synthetic-gpu-run) uses the same example 
 
 Run the commands in each linked guide from that guide's directory. Use clean working copies for separate campaigns. The pinned input checksums prevent mixing data revisions. Keep the archived trial files intact.
 
+The lightweight CPU checks use NumPy 2.1.3. For the full ETT input build, use NumPy 2.2.6 as in the transfer experiments. The input builder checks that each ETT file contains 69,680 data rows.
+
 | Paper | Entry point | What to reproduce |
 |---|---|---|
 | Sections 3–6 | [Check numerical bounds](bounds/check_bounds.py) | Numerical assumptions, quantization and conservative screening margins |
