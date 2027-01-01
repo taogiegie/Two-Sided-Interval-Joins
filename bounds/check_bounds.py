@@ -84,9 +84,24 @@ def verifier():
             assert err < D('4.1e-10')
         if w in (400,800):
             print("Centered sum bound at width",w,float(err))
+    # Width-sweep residual filter, including the generated W=400 verifier.
     eta = D(2)**-20
     assert 4*eta+2*eta*eta+D("1e-13") < D(2)**-17
     assert 2*800**2*(1<<20)**2 < 1<<61
+
+    # Numerical companion, Section 6: original fixed-width residual filter
+    # in resident/residual.py and transfer/C/residual.py (W=400).
+    # Half a grid step plus an allowance for binary64 residual subtraction.
+    eta400 = D(2)**-23 + D(2)**-52
+    error400 = 4*eta400 + 2*eta400**2 + D("1e-13")
+    radius400 = D(2)**-20
+    integer_bound400 = 2*400**2*(1 << 22)**2
+    assert error400 < radius400, "Fixed-width covariance bound exceeds the radius"
+    assert integer_bound400 < (1 << 63), "Fixed-width numerator exceeds int64"
+    print("Resident residual filter (W=400, grid=2^-22): covariance error bound",
+          float(error400), "< radius", float(radius400))
+    print("Resident residual filter (W=400): integer numerator bound",
+          integer_bound400, "<", 1 << 63)
 
 def external():
     alpha = D('1e-7')
